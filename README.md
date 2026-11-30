@@ -48,6 +48,13 @@ numbering, so they link number for number ("match": "number"). Asian sets have t
 numbers, so each is linked to the English set whose card names match best, then card by card by
 English name ("match": "name").
 
+## Fake-card model training set
+
+`build_dataset.py` (on the Mac) builds the Roboflow classification set: `real/` (a spread of the
+authentic library across languages, eras and prints, plus phone photos of genuine cards in
+`Pokemon TCG/Training/Genuine photos`), `fake/` (`Counterfeit/Obvious` and `Counterfeit/Convincing`)
+and `fan-made/` (`Counterfeit/Fan-made`), zipped as `~/Downloads/vellum-dataset-pokemon.zip`.
+
 ## Rebuilding
 
 On the Mac with Google Drive for desktop running:
