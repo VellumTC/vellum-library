@@ -1,0 +1,532 @@
+[
+{
+"id": "pmcg1",
+"year": "1996",
+"name": "拡張パック",
+"folder": "1996 拡張パック Expansion Pack",
+"pictures": 102,
+"prints": {
+"Holo": 14,
+"Normal": 88
+},
+"en": "Expansion Pack",
+"total": 102,
+"tcgdex": "PMCG1"
+},
+{
+"id": "pmcg2",
+"year": "1997",
+"name": "ポケモンジャングル",
+"folder": "1997 ポケモンジャングル Pokémon Jungle",
+"pictures": 48,
+"prints": {
+"Holo": 16,
+"Normal": 32
+},
+"en": "Pokémon Jungle",
+"total": 48,
+"tcgdex": "PMCG2"
+},
+{
+"id": "s12a",
+"year": "2022",
+"name": "VSTARユニバース",
+"folder": "2022 VSTARユニバース VSTAR Universe",
+"pictures": 254,
+"prints": {
+"Holo": 59,
+"IR": 37,
+"Normal": 119,
+"SIR": 35,
+"SR": 4
+},
+"en": "VSTAR Universe",
+"total": 172,
+"tcgdex": "S12a"
+},
+{
+"id": "s9",
+"year": "2022",
+"name": "スターバース",
+"folder": "2022 スターバース Star Birth",
+"pictures": 127,
+"prints": {
+"Holo": 49,
+"Normal": 78
+},
+"en": "Star Birth",
+"total": 100,
+"tcgdex": "S9"
+},
+{
+"id": "s10p",
+"year": "2022",
+"name": "スペースジャグラー",
+"folder": "2022 スペースジャグラー Space Juggler",
+"pictures": 88,
+"prints": {
+"Holo": 35,
+"Normal": 50,
+"SR": 3
+},
+"en": "Space Juggler",
+"total": 67,
+"tcgdex": "S10P"
+},
+{
+"id": "s10a",
+"year": "2022",
+"name": "ダークファンタズマ",
+"folder": "2022 ダークファンタズマ Dark Phantasma",
+"pictures": 99,
+"prints": {
+"Holo": 47,
+"Normal": 49,
+"SR": 3
+},
+"en": "Dark Phantasma",
+"total": 71,
+"tcgdex": "S10a"
+},
+{
+"id": "s9a",
+"year": "2022",
+"name": "バトルリージョン",
+"folder": "2022 バトルリージョン Battle Region",
+"pictures": 93,
+"prints": {
+"Holo": 48,
+"Normal": 45
+},
+"en": "Battle Region",
+"total": 67,
+"tcgdex": "S9a"
+},
+{
+"id": "s12",
+"year": "2022",
+"name": "パラダイムトリガー",
+"folder": "2022 パラダイムトリガー Paradigm Trigger",
+"pictures": 125,
+"prints": {
+"Holo": 49,
+"Normal": 76
+},
+"en": "Paradigm Trigger",
+"total": 98,
+"tcgdex": "S12"
+},
+{
+"id": "s11",
+"year": "2022",
+"name": "ロストアビス",
+"folder": "2022 ロストアビス Lost Abyss",
+"pictures": 127,
+"prints": {
+"Holo": 46,
+"Normal": 78,
+"SR": 3
+},
+"en": "Lost Abyss",
+"total": 100,
+"tcgdex": "S11"
+},
+{
+"id": "s11a",
+"year": "2022",
+"name": "白熱のアルカナ",
+"folder": "2022 白熱のアルカナ Incandescent Arcana",
+"pictures": 94,
+"prints": {
+"Holo": 45,
+"Normal": 46,
+"SR": 3
+},
+"en": "Incandescent Arcana",
+"total": 68,
+"tcgdex": "S11a"
+},
+{
+"id": "sv2d",
+"year": "2023",
+"name": "クレイバースト",
+"folder": "2023 クレイバースト Clay Burst",
+"pictures": 99,
+"prints": {
+"Holo": 42,
+"Normal": 57
+},
+"en": "Clay Burst",
+"total": 71,
+"tcgdex": "SV2D"
+},
+{
+"id": "sv4a",
+"year": "2023",
+"name": "シャイニートレジャーex",
+"folder": "2023 シャイニートレジャーex Shiny Treasure ex",
+"pictures": 320,
+"prints": {
+"Holo": 189,
+"Normal": 131
+},
+"en": "Shiny Treasure ex",
+"total": 190,
+"tcgdex": "SV4a"
+},
+{
+"id": "sv1s",
+"year": "2023",
+"name": "スカーレットex",
+"folder": "2023 スカーレットex Scarlet ex",
+"pictures": 108,
+"prints": {
+"Holo": 44,
+"Normal": 64
+},
+"en": "Scarlet ex",
+"total": 78,
+"tcgdex": "SV1S"
+},
+{
+"id": "sv2p",
+"year": "2023",
+"name": "スノーハザード",
+"folder": "2023 スノーハザード Snow Hazard",
+"pictures": 99,
+"prints": {
+"Holo": 42,
+"Normal": 57
+},
+"en": "Snow Hazard",
+"total": 71,
+"tcgdex": "SV2P"
+},
+{
+"id": "sv1a",
+"year": "2023",
+"name": "トリプレットビート",
+"folder": "2023 トリプレットビート Triplet Beat",
+"pictures": 103,
+"prints": {
+"Holo": 44,
+"Normal": 59
+},
+"en": "Triplet Beat",
+"total": 73,
+"tcgdex": "SV1a"
+},
+{
+"id": "sv1v",
+"year": "2023",
+"name": "バイオレットex",
+"folder": "2023 バイオレットex Violet ex",
+"pictures": 108,
+"prints": {
+"Holo": 24,
+"IR": 12,
+"Normal": 64,
+"SIR": 5,
+"SR": 3
+},
+"en": "Violet ex",
+"total": 78,
+"tcgdex": "SV1V"
+},
+{
+"id": "sv2a",
+"year": "2023",
+"name": "ポケモンカード151",
+"folder": "2023 ポケモンカード151 Pokémon Card 151",
+"pictures": 210,
+"prints": {
+"Holo": 53,
+"IR": 18,
+"Normal": 128,
+"SIR": 8,
+"SR": 3
+},
+"en": "Pokémon Card 151",
+"total": 165,
+"tcgdex": "SV2a"
+},
+{
+"id": "sv3a",
+"year": "2023",
+"name": "レイジングサーフ",
+"folder": "2023 レイジングサーフ Raging Surf",
+"pictures": 92,
+"prints": {
+"Holo": 44,
+"Normal": 48
+},
+"en": "Raging Surf",
+"total": 62,
+"tcgdex": "SV3a"
+},
+{
+"id": "sv4k",
+"year": "2023",
+"name": "古代の咆哮",
+"folder": "2023 古代の咆哮 Ancient Roar",
+"pictures": 95,
+"prints": {
+"Holo": 43,
+"Normal": 52
+},
+"en": "Ancient Roar",
+"total": 66,
+"tcgdex": "SV4K"
+},
+{
+"id": "sv4m",
+"year": "2023",
+"name": "未来の一閃",
+"folder": "2023 未来の一閃 Future Flash",
+"pictures": 95,
+"prints": {
+"Holo": 43,
+"Normal": 52
+},
+"en": "Future Flash",
+"total": 66,
+"tcgdex": "SV4M"
+},
+{
+"id": "sv3",
+"year": "2023",
+"name": "黒炎の支配者",
+"folder": "2023 黒炎の支配者 Ruler of the Black Flame",
+"pictures": 141,
+"prints": {
+"Holo": 51,
+"Normal": 90
+},
+"en": "Ruler of the Black Flame",
+"total": 108,
+"tcgdex": "SV3"
+},
+{
+"id": "sv5a",
+"year": "2024",
+"name": "クリムゾンヘイズ",
+"folder": "2024 クリムゾンヘイズ Crimson Haze",
+"pictures": 96,
+"prints": {
+"Holo": 46,
+"Normal": 50
+},
+"en": "Crimson Haze",
+"total": 66,
+"tcgdex": "SV5a"
+},
+{
+"id": "svls",
+"year": "2024",
+"name": "スターターセット テラスタイプ：ステラ ソウブレイズex",
+"folder": "2024 スターターセット テラスタイプ：ステラ ソウブレイズex Starter Set Tera Type Stellar Ceruledge ex",
+"pictures": 22,
+"prints": {
+"Normal": 22
+},
+"en": "Starter Set Tera Type Stellar Ceruledge ex",
+"total": 22,
+"tcgdex": "SVLS"
+},
+{
+"id": "svln",
+"year": "2024",
+"name": "スターターセット テラスタイプ：ステラ ニンフィアex",
+"folder": "2024 スターターセット テラスタイプ：ステラ ニンフィアex Starter Set Tera Type Stellar Sylveon ex",
+"pictures": 22,
+"prints": {
+"Normal": 22
+},
+"en": "Starter Set Tera Type Stellar Sylveon ex",
+"total": 22,
+"tcgdex": "SVLN"
+},
+{
+"id": "sv7",
+"year": "2024",
+"name": "ステラミラクル",
+"folder": "2024 ステラミラクル Stellar Miracle",
+"pictures": 135,
+"prints": {
+"Holo": 17,
+"Normal": 118
+},
+"en": "Stellar Miracle",
+"total": 102,
+"tcgdex": "SV7"
+},
+{
+"id": "sv8a",
+"year": "2024",
+"name": "テラスタルフェスex",
+"folder": "2024 テラスタルフェスex Terastal Festival ex",
+"pictures": 237,
+"prints": {
+"Holo": 35,
+"Normal": 202
+},
+"en": "Terastal Festival ex",
+"total": 187,
+"tcgdex": "SV8a"
+},
+{
+"id": "svk",
+"year": "2024",
+"name": "デッキビルドBOX ステラミラクル",
+"folder": "2024 デッキビルドBOX ステラミラクル Deck Build Box Stellar Miracle",
+"pictures": 44,
+"prints": {
+"Normal": 44
+},
+"en": "Deck Build Box Stellar Miracle",
+"total": 44,
+"tcgdex": "SVK"
+},
+{
+"id": "sv6a",
+"year": "2024",
+"name": "ナイトワンダラー",
+"folder": "2024 ナイトワンダラー Night Wanderer",
+"pictures": 94,
+"prints": {
+"Holo": 26,
+"IR": 12,
+"Normal": 48,
+"SIR": 5,
+"SR": 3
+},
+"en": "Night Wanderer",
+"total": 64,
+"tcgdex": "SV6a"
+},
+{
+"id": "sv5k",
+"year": "2024",
+"name": "ワイルドフォース",
+"folder": "2024 ワイルドフォース Wild Force",
+"pictures": 100,
+"prints": {
+"Holo": 25,
+"IR": 12,
+"Normal": 55,
+"SIR": 5,
+"SR": 3
+},
+"en": "Wild Force",
+"total": 71,
+"tcgdex": "SV5K"
+},
+{
+"id": "sv6",
+"year": "2024",
+"name": "変幻の仮面",
+"folder": "2024 変幻の仮面 Mask of Change",
+"pictures": 133,
+"prints": {
+"Holo": 31,
+"IR": 12,
+"Normal": 81,
+"SIR": 6,
+"SR": 3
+},
+"en": "Mask of Change",
+"total": 101,
+"tcgdex": "SV6"
+},
+{
+"id": "sv7a",
+"year": "2024",
+"name": "楽園ドラゴーナ",
+"folder": "2024 楽園ドラゴーナ Paradise Dragona",
+"pictures": 94,
+"prints": {
+"Holo": 13,
+"Normal": 81
+},
+"en": "Paradise Dragona",
+"total": 64,
+"tcgdex": "SV7a"
+},
+{
+"id": "sv8",
+"year": "2024",
+"name": "超電ブレイカー",
+"folder": "2024 超電ブレイカー Super Electric Breaker",
+"pictures": 138,
+"prints": {
+"Holo": 30,
+"IR": 12,
+"Normal": 87,
+"SIR": 6,
+"SR": 3
+},
+"en": "Super Electric Breaker",
+"total": 106,
+"tcgdex": "SV8"
+},
+{
+"id": "sv9",
+"year": "2025",
+"name": "バトルパートナーズ",
+"folder": "2025 バトルパートナーズ Battle Partners",
+"pictures": 132,
+"prints": {
+"Holo": 18,
+"Normal": 114
+},
+"en": "Battle Partners",
+"total": 100,
+"tcgdex": "SV9"
+},
+{
+"id": "sv10",
+"year": "2025",
+"name": "ロケット団の栄光",
+"folder": "2025 ロケット団の栄光 Glory of Team Rocket",
+"pictures": 132,
+"prints": {
+"Holo": 31,
+"IR": 12,
+"Normal": 80,
+"SIR": 6,
+"SR": 3
+},
+"en": "Glory of Team Rocket",
+"total": 98,
+"tcgdex": "SV10"
+},
+{
+"id": "sv9a",
+"year": "2025",
+"name": "熱風のアリーナ",
+"folder": "2025 熱風のアリーナ Heat Wave Arena",
+"pictures": 92,
+"prints": {
+"Normal": 92
+},
+"en": "Heat Wave Arena",
+"total": 63,
+"tcgdex": "SV9a"
+},
+{
+"id": "m6a",
+"year": "2026",
+"name": "30th CELEBRATION",
+"folder": "2026 30th CELEBRATION",
+"pictures": 172,
+"prints": {
+"Holo": 42,
+"IR": 20,
+"Normal": 100,
+"SIR": 10
+},
+"en": "30th Celebration",
+"total": 103,
+"tcgdex": "M6a"
+}
+]

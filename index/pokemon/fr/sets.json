@@ -1,0 +1,1883 @@
+[
+{
+"id": "base3",
+"year": "1999",
+"name": "Fossile",
+"folder": "1999 Fossile Fossil",
+"pictures": 124,
+"prints": {
+"1st Edition Holo": 15,
+"1st Edition": 47,
+"Unlimited Holo": 15,
+"Unlimited": 47
+},
+"en": "Fossil",
+"total": 62,
+"tcgdex": "base3"
+},
+{
+"id": "base2",
+"year": "1999",
+"name": "Jungle",
+"folder": "1999 Jungle",
+"pictures": 128,
+"prints": {
+"1st Edition Holo": 16,
+"1st Edition": 48,
+"Unlimited Holo": 16,
+"Unlimited": 48
+},
+"total": 64,
+"tcgdex": "base2"
+},
+{
+"id": "base1",
+"year": "1999",
+"name": "Set de Base",
+"folder": "1999 Set de Base Base Set",
+"pictures": 196,
+"prints": {
+"1st Edition Holo": 15,
+"1st Edition": 79,
+"Unlimited Holo": 16,
+"Unlimited": 86
+},
+"en": "Base Set",
+"total": 102,
+"tcgdex": "base1"
+},
+{
+"id": "basep",
+"year": "1999",
+"name": "Wizards Black Star Promos",
+"folder": "1999 Wizards Black Star Promos",
+"pictures": 26,
+"prints": {
+"Holo": 2,
+"Normal": 24
+},
+"total": 53,
+"tcgdex": "basep"
+},
+{
+"id": "neo1",
+"year": "2000",
+"name": "Neo Genesis",
+"folder": "2000 Neo Genesis",
+"pictures": 216,
+"prints": {
+"1st Edition Holo": 19,
+"1st Edition": 86,
+"Unlimited Holo": 19,
+"Unlimited": 92
+},
+"total": 111,
+"tcgdex": "neo1"
+},
+{
+"id": "base5",
+"year": "2000",
+"name": "Team Rocket",
+"folder": "2000 Team Rocket",
+"pictures": 166,
+"prints": {
+"1st Edition Holo": 17,
+"1st Edition": 66,
+"Unlimited Holo": 17,
+"Unlimited": 66
+},
+"total": 82,
+"tcgdex": "base5"
+},
+{
+"id": "neo2",
+"year": "2001",
+"name": "Neo Discovery",
+"folder": "2001 Neo Discovery",
+"pictures": 149,
+"prints": {
+"1st Edition Holo": 17,
+"1st Edition": 57,
+"Unlimited Holo": 17,
+"Unlimited": 58
+},
+"total": 75,
+"tcgdex": "neo2"
+},
+{
+"id": "neo3",
+"year": "2001",
+"name": "Neo Revelation",
+"folder": "2001 Neo Revelation",
+"pictures": 132,
+"prints": {
+"1st Edition Holo": 16,
+"1st Edition": 50,
+"Unlimited Holo": 16,
+"Unlimited": 50
+},
+"total": 64,
+"tcgdex": "neo3"
+},
+{
+"id": "ecard1",
+"year": "2002",
+"name": "Expedition",
+"folder": "2002 Expedition Expedition Base Set",
+"pictures": 165,
+"prints": {
+"Holo": 32,
+"Normal": 133
+},
+"en": "Expedition Base Set",
+"total": 165,
+"tcgdex": "ecard1"
+},
+{
+"id": "neo4",
+"year": "2002",
+"name": "Neo Destiny",
+"folder": "2002 Neo Destiny",
+"pictures": 226,
+"prints": {
+"1st Edition Holo": 24,
+"1st Edition": 89,
+"Unlimited Holo": 24,
+"Unlimited": 89
+},
+"total": 105,
+"tcgdex": "neo4"
+},
+{
+"id": "ecard2",
+"year": "2003",
+"name": "Aquapolis",
+"folder": "2003 Aquapolis",
+"pictures": 186,
+"prints": {
+"Holo": 35,
+"Normal": 151
+},
+"total": 147,
+"tcgdex": "ecard2"
+},
+{
+"id": "ex3",
+"year": "2003",
+"name": "EX Dragon",
+"folder": "2003 EX Dragon Dragon",
+"pictures": 100,
+"prints": {
+"Holo": 23,
+"Normal": 77
+},
+"en": "Dragon",
+"total": 97,
+"tcgdex": "ex3"
+},
+{
+"id": "ex1",
+"year": "2003",
+"name": "EX Rubis & Saphir",
+"folder": "2003 EX Rubis & Saphir Ruby & Sapphire",
+"pictures": 109,
+"prints": {
+"Holo": 20,
+"Normal": 89
+},
+"en": "Ruby & Sapphire",
+"total": 109,
+"tcgdex": "ex1"
+},
+{
+"id": "ex2",
+"year": "2003",
+"name": "EX Tempête de sable",
+"folder": "2003 EX Tempête de sable Sandstorm",
+"pictures": 100,
+"prints": {
+"Holo": 21,
+"Normal": 79
+},
+"en": "Sandstorm",
+"total": 100,
+"tcgdex": "ex2"
+},
+{
+"id": "ex5",
+"year": "2004",
+"name": "EX Légendes Oubliées",
+"folder": "2004 EX Légendes Oubliées Hidden Legends",
+"pictures": 102,
+"prints": {
+"Holo": 20,
+"Normal": 82
+},
+"en": "Hidden Legends",
+"total": 101,
+"tcgdex": "ex5"
+},
+{
+"id": "ex6",
+"year": "2004",
+"name": "EX Rouge Feu & Vert Feuille",
+"folder": "2004 EX Rouge Feu & Vert Feuille FireRed & LeafGreen",
+"pictures": 116,
+"prints": {
+"Holo": 29,
+"Normal": 87
+},
+"en": "FireRed & LeafGreen",
+"total": 112,
+"tcgdex": "ex6"
+},
+{
+"id": "ex4",
+"year": "2004",
+"name": "EX Team Magma vs Team Aqua",
+"folder": "2004 EX Team Magma vs Team Aqua Team Magma vs Team Aqua",
+"pictures": 97,
+"prints": {
+"Holo": 19,
+"Normal": 78
+},
+"en": "Team Magma vs Team Aqua",
+"total": 95,
+"tcgdex": "ex4"
+},
+{
+"id": "pop1",
+"year": "2004",
+"name": "POP Série 1",
+"folder": "2004 POP Série 1 POP Series 1",
+"pictures": 17,
+"prints": {
+"Normal": 17
+},
+"en": "POP Series 1",
+"total": 17,
+"tcgdex": "pop1"
+},
+{
+"id": "ex8",
+"year": "2005",
+"name": "EX Deoxys",
+"folder": "2005 EX Deoxys Deoxys",
+"pictures": 108,
+"prints": {
+"Holo": 24,
+"Normal": 84
+},
+"en": "Deoxys",
+"total": 107,
+"tcgdex": "ex8"
+},
+{
+"id": "ex11",
+"year": "2005",
+"name": "EX Espèces Delta",
+"folder": "2005 EX Espèces Delta Delta Species",
+"pictures": 114,
+"prints": {
+"Holo": 25,
+"Normal": 89
+},
+"en": "Delta Species",
+"total": 113,
+"tcgdex": "ex11"
+},
+{
+"id": "ex10",
+"year": "2005",
+"name": "EX Forces Cachées",
+"folder": "2005 EX Forces Cachées Unseen Forces",
+"pictures": 117,
+"prints": {
+"Holo": 32,
+"Normal": 85
+},
+"en": "Unseen Forces",
+"total": 115,
+"tcgdex": "ex10"
+},
+{
+"id": "ex9",
+"year": "2005",
+"name": "EX Émeraude",
+"folder": "2005 EX Émeraude Emerald",
+"pictures": 107,
+"prints": {
+"Holo": 25,
+"Normal": 82
+},
+"en": "Emerald",
+"total": 106,
+"tcgdex": "ex9"
+},
+{
+"id": "pop2",
+"year": "2005",
+"name": "POP Série 2",
+"folder": "2005 POP Série 2 POP Series 2",
+"pictures": 17,
+"prints": {
+"Normal": 17
+},
+"en": "POP Series 2",
+"total": 17,
+"tcgdex": "pop2"
+},
+{
+"id": "ex12",
+"year": "2006",
+"name": "EX Créateurs de légendes",
+"folder": "2006 EX Créateurs de légendes Legend Maker",
+"pictures": 93,
+"prints": {
+"Holo": 25,
+"Normal": 68
+},
+"en": "Legend Maker",
+"total": 92,
+"tcgdex": "ex12"
+},
+{
+"id": "ex13",
+"year": "2006",
+"name": "EX Fantômes Holon",
+"folder": "2006 EX Fantômes Holon Holon Phantoms",
+"pictures": 111,
+"prints": {
+"Holo": 28,
+"Normal": 83
+},
+"en": "Holon Phantoms",
+"total": 110,
+"tcgdex": "ex13"
+},
+{
+"id": "ex14",
+"year": "2006",
+"name": "EX Gardiens de Cristal",
+"folder": "2006 EX Gardiens de Cristal Crystal Guardians",
+"pictures": 100,
+"prints": {
+"Holo": 23,
+"Normal": 77
+},
+"en": "Crystal Guardians",
+"total": 100,
+"tcgdex": "ex14"
+},
+{
+"id": "ex15",
+"year": "2006",
+"name": "EX Île des Dragons",
+"folder": "2006 EX Île des Dragons Dragon Frontiers",
+"pictures": 101,
+"prints": {
+"Holo": 24,
+"Normal": 77
+},
+"en": "Dragon Frontiers",
+"total": 101,
+"tcgdex": "ex15"
+},
+{
+"id": "pop3",
+"year": "2006",
+"name": "POP Série 3",
+"folder": "2006 POP Série 3 POP Series 3",
+"pictures": 17,
+"prints": {
+"Normal": 17
+},
+"en": "POP Series 3",
+"total": 17,
+"tcgdex": "pop3"
+},
+{
+"id": "pop4",
+"year": "2006",
+"name": "POP Série 4",
+"folder": "2006 POP Série 4 POP Series 4",
+"pictures": 17,
+"prints": {
+"Normal": 17
+},
+"en": "POP Series 4",
+"total": 17,
+"tcgdex": "pop4"
+},
+{
+"id": "ex16",
+"year": "2007",
+"name": "EX Gardiens du Pouvoir",
+"folder": "2007 EX Gardiens du Pouvoir Power Keepers",
+"pictures": 108,
+"prints": {
+"Holo": 26,
+"Normal": 82
+},
+"en": "Power Keepers",
+"total": 108,
+"tcgdex": "ex16"
+},
+{
+"id": "dp3",
+"year": "2007",
+"name": "Merveilles Secrètes",
+"folder": "2007 Merveilles Secrètes Secret Wonders",
+"pictures": 132,
+"prints": {
+"Holo": 19,
+"Normal": 113
+},
+"en": "Secret Wonders",
+"total": 132,
+"tcgdex": "dp3"
+},
+{
+"id": "pop7",
+"year": "2008",
+"name": "POP Série 7",
+"folder": "2008 POP Série 7 POP Series 7",
+"pictures": 17,
+"prints": {
+"Normal": 17
+},
+"en": "POP Series 7",
+"total": 17,
+"tcgdex": "pop7"
+},
+{
+"id": "pop9",
+"year": "2009",
+"name": "POP Série 9",
+"folder": "2009 POP Série 9 POP Series 9",
+"pictures": 17,
+"prints": {
+"Normal": 17
+},
+"en": "POP Series 9",
+"total": 17,
+"tcgdex": "pop9"
+},
+{
+"id": "pl1",
+"year": "2009",
+"name": "Platine",
+"folder": "2009 Platine Platinum",
+"pictures": 136,
+"prints": {
+"Holo": 25,
+"Normal": 108,
+"Reverse Holo": 3
+},
+"en": "Platinum",
+"total": 127,
+"tcgdex": "pl1"
+},
+{
+"id": "pl2",
+"year": "2009",
+"name": "Rivaux Émergeants",
+"folder": "2009 Rivaux Émergeants Rising Rivals",
+"pictures": 121,
+"prints": {
+"Holo": 22,
+"Normal": 98,
+"Reverse Holo": 1
+},
+"en": "Rising Rivals",
+"total": 111,
+"tcgdex": "pl2"
+},
+{
+"id": "pl3",
+"year": "2009",
+"name": "Vainqueurs Suprêmes",
+"folder": "2009 Vainqueurs Suprêmes Supreme Victors",
+"pictures": 162,
+"prints": {
+"Holo": 33,
+"Normal": 129
+},
+"en": "Supreme Victors",
+"total": 147,
+"tcgdex": "pl3"
+},
+{
+"id": "hgss2",
+"year": "2010",
+"name": "Déchaînement",
+"folder": "2010 Déchaînement Unleashed",
+"pictures": 96,
+"prints": {
+"Holo": 21,
+"Normal": 75
+},
+"en": "Unleashed",
+"total": 95,
+"tcgdex": "hgss2"
+},
+{
+"id": "hgss1",
+"year": "2010",
+"name": "HeartGold SoulSilver",
+"folder": "2010 HeartGold SoulSilver",
+"pictures": 124,
+"prints": {
+"Holo": 20,
+"Normal": 104
+},
+"total": 123,
+"tcgdex": "hgss1"
+},
+{
+"id": "hgss3",
+"year": "2010",
+"name": "Indomptable",
+"folder": "2010 Indomptable Undaunted",
+"pictures": 91,
+"prints": {
+"Holo": 14,
+"Normal": 77
+},
+"en": "Undaunted",
+"total": 90,
+"tcgdex": "hgss3"
+},
+{
+"id": "hgss4",
+"year": "2010",
+"name": "Triomphant",
+"folder": "2010 Triomphant Triumphant",
+"pictures": 102,
+"prints": {
+"Holo": 17,
+"Normal": 85
+},
+"en": "Triumphant",
+"total": 102,
+"tcgdex": "hgss4"
+},
+{
+"id": "bw3",
+"year": "2011",
+"name": "Nobles Victoires",
+"folder": "2011 Nobles Victoires Noble Victories",
+"pictures": 102,
+"prints": {
+"Holo": 18,
+"Normal": 83,
+"SR": 1
+},
+"en": "Noble Victories",
+"total": 101,
+"tcgdex": "bw3"
+},
+{
+"id": "bw1",
+"year": "2011",
+"name": "Noir & Blanc",
+"folder": "2011 Noir & Blanc Black & White",
+"pictures": 115,
+"prints": {
+"Holo": 14,
+"Normal": 100,
+"SR": 1
+},
+"en": "Black & White",
+"total": 114,
+"tcgdex": "bw1"
+},
+{
+"id": "bw2",
+"year": "2011",
+"name": "Pouvoirs Émergents",
+"folder": "2011 Pouvoirs Émergents Emerging Powers",
+"pictures": 98,
+"prints": {
+"Holo": 12,
+"Normal": 86
+},
+"en": "Emerging Powers",
+"total": 98,
+"tcgdex": "bw2"
+},
+{
+"id": "bwp",
+"year": "2011",
+"name": "Promo BW",
+"folder": "2011 Promo BW BW Black Star Promos",
+"pictures": 101,
+"prints": {
+"Normal": 101
+},
+"en": "BW Black Star Promos",
+"total": 101,
+"tcgdex": "bwp"
+},
+{
+"id": "dv1",
+"year": "2012",
+"name": "Coffre des Dragons",
+"folder": "2012 Coffre des Dragons Dragon Vault",
+"pictures": 21,
+"prints": {
+"Holo": 21
+},
+"en": "Dragon Vault",
+"total": 20,
+"tcgdex": "dv1"
+},
+{
+"id": "bw4",
+"year": "2012",
+"name": "Destinées Futures",
+"folder": "2012 Destinées Futures Next Destinies",
+"pictures": 103,
+"prints": {
+"Holo": 22,
+"Normal": 77,
+"SR": 4
+},
+"en": "Next Destinies",
+"total": 99,
+"tcgdex": "bw4"
+},
+{
+"id": "bw6",
+"year": "2012",
+"name": "Dragons Éxaltés",
+"folder": "2012 Dragons Éxaltés Dragons Exalted",
+"pictures": 128,
+"prints": {
+"Holo": 25,
+"Normal": 99,
+"SR": 4
+},
+"en": "Dragons Exalted",
+"total": 124,
+"tcgdex": "bw6"
+},
+{
+"id": "bw5",
+"year": "2012",
+"name": "Explorateurs Obscurs",
+"folder": "2012 Explorateurs Obscurs Dark Explorers",
+"pictures": 111,
+"prints": {
+"Holo": 21,
+"Normal": 87,
+"SR": 3
+},
+"en": "Dark Explorers",
+"total": 108,
+"tcgdex": "bw5"
+},
+{
+"id": "bw7",
+"year": "2012",
+"name": "Frontières Franchies",
+"folder": "2012 Frontières Franchies Boundaries Crossed",
+"pictures": 153,
+"prints": {
+"Holo": 39,
+"Normal": 110,
+"SR": 4
+},
+"en": "Boundaries Crossed",
+"total": 149,
+"tcgdex": "bw7"
+},
+{
+"id": "xy0",
+"year": "2013",
+"name": "Bienvenue à Kalos",
+"folder": "2013 Bienvenue à Kalos Kalos Starter Set",
+"pictures": 39,
+"prints": {
+"Normal": 39
+},
+"en": "Kalos Starter Set",
+"total": 39,
+"tcgdex": "xy0"
+},
+{
+"id": "2013bw",
+"year": "2013",
+"name": "Collection McDonald's 2013",
+"folder": "2013 Collection McDonald's 2013",
+"pictures": 12,
+"prints": {
+"Holo": 12
+},
+"total": 12,
+"tcgdex": "2013bw"
+},
+{
+"id": "bw10",
+"year": "2013",
+"name": "Explosion Plasma",
+"folder": "2013 Explosion Plasma Plasma Blast",
+"pictures": 105,
+"prints": {
+"Holo": 1,
+"Normal": 100,
+"SR": 4
+},
+"en": "Plasma Blast",
+"total": 101,
+"tcgdex": "bw10"
+},
+{
+"id": "bw9",
+"year": "2013",
+"name": "Glaciation Plasma",
+"folder": "2013 Glaciation Plasma Plasma Freeze",
+"pictures": 122,
+"prints": {
+"Normal": 116,
+"SR": 6
+},
+"en": "Plasma Freeze",
+"total": 116,
+"tcgdex": "bw9"
+},
+{
+"id": "xyp",
+"year": "2013",
+"name": "Promo XY",
+"folder": "2013 Promo XY XY Black Star Promos",
+"pictures": 216,
+"prints": {
+"Normal": 216
+},
+"en": "XY Black Star Promos",
+"total": 211,
+"tcgdex": "xyp"
+},
+{
+"id": "bw8",
+"year": "2013",
+"name": "Tempète Plasma",
+"folder": "2013 Tempète Plasma Plasma Storm",
+"pictures": 138,
+"prints": {
+"Normal": 135,
+"SR": 3
+},
+"en": "Plasma Storm",
+"total": 135,
+"tcgdex": "bw8"
+},
+{
+"id": "xy3",
+"year": "2014",
+"name": "Poings Furieux",
+"folder": "2014 Poings Furieux Furious Fists",
+"pictures": 114,
+"prints": {
+"Normal": 112,
+"SR": 2
+},
+"en": "Furious Fists",
+"total": 111,
+"tcgdex": "xy3"
+},
+{
+"id": "xy4",
+"year": "2014",
+"name": "Vigueur Spectrale",
+"folder": "2014 Vigueur Spectrale Phantom Forces",
+"pictures": 124,
+"prints": {
+"Normal": 121,
+"SR": 3
+},
+"en": "Phantom Forces",
+"total": 119,
+"tcgdex": "xy4"
+},
+{
+"id": "xy1",
+"year": "2014",
+"name": "XY",
+"folder": "2014 XY",
+"pictures": 146,
+"prints": {
+"Normal": 146
+},
+"total": 146,
+"tcgdex": "xy1"
+},
+{
+"id": "xy2",
+"year": "2014",
+"name": "Étincelles",
+"folder": "2014 Étincelles Flashfire",
+"pictures": 110,
+"prints": {
+"Normal": 107,
+"SR": 3
+},
+"en": "Flashfire",
+"total": 106,
+"tcgdex": "xy2"
+},
+{
+"id": "xy6",
+"year": "2015",
+"name": "Ciel Rugissant",
+"folder": "2015 Ciel Rugissant Roaring Skies",
+"pictures": 112,
+"prints": {
+"Normal": 110,
+"SR": 2
+},
+"en": "Roaring Skies",
+"total": 108,
+"tcgdex": "xy6"
+},
+{
+"id": "dc1",
+"year": "2015",
+"name": "Double Danger",
+"folder": "2015 Double Danger Double Crisis",
+"pictures": 34,
+"prints": {
+"Normal": 34
+},
+"en": "Double Crisis",
+"total": 34,
+"tcgdex": "dc1"
+},
+{
+"id": "xy8",
+"year": "2015",
+"name": "Impulsion Turbo",
+"folder": "2015 Impulsion Turbo BREAKthrough",
+"pictures": 165,
+"prints": {
+"Normal": 163,
+"SR": 2
+},
+"en": "BREAKthrough",
+"total": 162,
+"tcgdex": "xy8"
+},
+{
+"id": "xy7",
+"year": "2015",
+"name": "Origines Antiques",
+"folder": "2015 Origines Antiques Ancient Origins",
+"pictures": 101,
+"prints": {
+"Normal": 96,
+"SR": 5
+},
+"en": "Ancient Origins",
+"total": 98,
+"tcgdex": "xy7"
+},
+{
+"id": "xy5",
+"year": "2015",
+"name": "Primo-Choc",
+"folder": "2015 Primo-Choc Primal Clash",
+"pictures": 164,
+"prints": {
+"Normal": 160,
+"SR": 4
+},
+"en": "Primal Clash",
+"total": 160,
+"tcgdex": "xy5"
+},
+{
+"id": "g1",
+"year": "2016",
+"name": "Générations",
+"folder": "2016 Générations",
+"pictures": 117,
+"prints": {
+"Normal": 117
+},
+"en": "Generations",
+"total": 83,
+"tcgdex": "g1"
+},
+{
+"id": "xy10",
+"year": "2016",
+"name": "Impact des Destins",
+"folder": "2016 Impact des Destins Fates Collide",
+"pictures": 129,
+"prints": {
+"Normal": 128,
+"SR": 1
+},
+"en": "Fates Collide",
+"total": 124,
+"tcgdex": "xy10"
+},
+{
+"id": "xy11",
+"year": "2016",
+"name": "Offensive Vapeur",
+"folder": "2016 Offensive Vapeur Steam Siege",
+"pictures": 116,
+"prints": {
+"Normal": 114,
+"SR": 2
+},
+"en": "Steam Siege",
+"total": 114,
+"tcgdex": "xy11"
+},
+{
+"id": "xy9",
+"year": "2016",
+"name": "Rupture Turbo",
+"folder": "2016 Rupture Turbo BREAKpoint",
+"pictures": 126,
+"prints": {
+"Normal": 125,
+"SR": 1
+},
+"en": "BREAKpoint",
+"total": 122,
+"tcgdex": "xy9"
+},
+{
+"id": "xy12",
+"year": "2016",
+"name": "Évolutions",
+"folder": "2016 Évolutions",
+"pictures": 113,
+"prints": {
+"Normal": 108,
+"SR": 5
+},
+"en": "Evolutions",
+"total": 108,
+"tcgdex": "xy12"
+},
+{
+"id": "sm2",
+"year": "2017",
+"name": "Gardiens Ascendants",
+"folder": "2017 Gardiens Ascendants Guardians Rising",
+"pictures": 169,
+"prints": {
+"Normal": 145,
+"SR": 24
+},
+"en": "Guardians Rising",
+"total": 145,
+"tcgdex": "sm2"
+},
+{
+"id": "sm4",
+"year": "2017",
+"name": "Invasion Carmin",
+"folder": "2017 Invasion Carmin Crimson Invasion",
+"pictures": 125,
+"prints": {
+"Normal": 112,
+"SR": 13
+},
+"en": "Crimson Invasion",
+"total": 111,
+"tcgdex": "sm4"
+},
+{
+"id": "sm3",
+"year": "2017",
+"name": "Ombres Ardentes",
+"folder": "2017 Ombres Ardentes Burning Shadows",
+"pictures": 169,
+"prints": {
+"Holo": 43,
+"Normal": 104,
+"RR": 13,
+"SR": 9
+},
+"en": "Burning Shadows",
+"total": 147,
+"tcgdex": "sm3"
+},
+{
+"id": "sm1",
+"year": "2017",
+"name": "Soleil et Lune",
+"folder": "2017 Soleil et Lune Sun & Moon",
+"pictures": 163,
+"prints": {
+"Normal": 149,
+"SR": 14
+},
+"en": "Sun & Moon",
+"total": 149,
+"tcgdex": "sm1"
+},
+{
+"id": "2018sm-fr",
+"year": "2018",
+"name": "Collection McDonald's 2018",
+"folder": "2018 Collection McDonald's 2018",
+"pictures": 40,
+"prints": {
+"Normal": 40
+},
+"total": 40,
+"tcgdex": "2018sm-fr"
+},
+{
+"id": "sm6",
+"year": "2018",
+"name": "Lumière Interdite",
+"folder": "2018 Lumière Interdite Forbidden Light",
+"pictures": 146,
+"prints": {
+"Normal": 131,
+"SR": 15
+},
+"en": "Forbidden Light",
+"total": 131,
+"tcgdex": "sm6"
+},
+{
+"id": "sm7",
+"year": "2018",
+"name": "Tempête Céleste",
+"folder": "2018 Tempête Céleste Celestial Storm",
+"pictures": 183,
+"prints": {
+"Normal": 168,
+"SR": 15
+},
+"en": "Celestial Storm",
+"total": 168,
+"tcgdex": "sm7"
+},
+{
+"id": "sm8",
+"year": "2018",
+"name": "Tonnerre Perdu",
+"folder": "2018 Tonnerre Perdu Lost Thunder",
+"pictures": 236,
+"prints": {
+"Normal": 214,
+"SR": 22
+},
+"en": "Lost Thunder",
+"total": 214,
+"tcgdex": "sm8"
+},
+{
+"id": "sm5",
+"year": "2018",
+"name": "Ultra-Prisme",
+"folder": "2018 Ultra-Prisme Ultra Prism",
+"pictures": 173,
+"prints": {
+"Normal": 156,
+"SR": 17
+},
+"en": "Ultra Prism",
+"total": 156,
+"tcgdex": "sm5"
+},
+{
+"id": "sm10",
+"year": "2019",
+"name": "Alliance Infaillible",
+"folder": "2019 Alliance Infaillible Unbroken Bonds",
+"pictures": 234,
+"prints": {
+"Normal": 214,
+"SR": 20
+},
+"en": "Unbroken Bonds",
+"total": 214,
+"tcgdex": "sm10"
+},
+{
+"id": "2019sm-fr",
+"year": "2019",
+"name": "Collection McDonald's 2019",
+"folder": "2019 Collection McDonald's 2019",
+"pictures": 40,
+"prints": {
+"Holo": 1,
+"Normal": 39
+},
+"total": 40,
+"tcgdex": "2019sm-fr"
+},
+{
+"id": "sm9",
+"year": "2019",
+"name": "Duo de Choc",
+"folder": "2019 Duo de Choc Team Up",
+"pictures": 196,
+"prints": {
+"Normal": 181,
+"SR": 15
+},
+"en": "Team Up",
+"total": 181,
+"tcgdex": "sm9"
+},
+{
+"id": "det1",
+"year": "2019",
+"name": "Détective Pikachu",
+"folder": "2019 Détective Pikachu",
+"pictures": 18,
+"prints": {
+"Normal": 18
+},
+"en": "Detective Pikachu",
+"total": 18,
+"tcgdex": "det1"
+},
+{
+"id": "sm11",
+"year": "2019",
+"name": "Harmonie des Esprits",
+"folder": "2019 Harmonie des Esprits Unified Minds",
+"pictures": 258,
+"prints": {
+"Normal": 236,
+"SR": 22
+},
+"en": "Unified Minds",
+"total": 236,
+"tcgdex": "sm11"
+},
+{
+"id": "swshp",
+"year": "2019",
+"name": "Promo SWSH",
+"folder": "2019 Promo SWSH SWSH Black Star Promos",
+"pictures": 301,
+"prints": {
+"Holo": 295,
+"Normal": 6
+},
+"en": "SWSH Black Star Promos",
+"total": 307,
+"tcgdex": "swshp"
+},
+{
+"id": "sm12",
+"year": "2019",
+"name": "Éclipse Cosmique",
+"folder": "2019 Éclipse Cosmique Cosmic Eclipse",
+"pictures": 271,
+"prints": {
+"Normal": 236,
+"SR": 35
+},
+"en": "Cosmic Eclipse",
+"total": 236,
+"tcgdex": "sm12"
+},
+{
+"id": "swsh2",
+"year": "2020",
+"name": "Clash des Rebelles",
+"folder": "2020 Clash des Rebelles Rebel Clash",
+"pictures": 209,
+"prints": {
+"Holo": 59,
+"Normal": 133,
+"RR": 11,
+"SR": 6
+},
+"en": "Rebel Clash",
+"total": 192,
+"tcgdex": "swsh2"
+},
+{
+"id": "swsh3-5",
+"year": "2020",
+"name": "La Voie du Maître",
+"folder": "2020 La Voie du Maître Champion's Path",
+"pictures": 80,
+"prints": {
+"Holo": 29,
+"Normal": 44,
+"SR": 7
+},
+"en": "Champion's Path",
+"total": 73,
+"tcgdex": "swsh3.5"
+},
+{
+"id": "swsh3",
+"year": "2020",
+"name": "Ténèbres Embrasées",
+"folder": "2020 Ténèbres Embrasées Darkness Ablaze",
+"pictures": 201,
+"prints": {
+"Holo": 52,
+"Normal": 137,
+"RR": 7,
+"SR": 5
+},
+"en": "Darkness Ablaze",
+"total": 189,
+"tcgdex": "swsh3"
+},
+{
+"id": "swsh4",
+"year": "2020",
+"name": "Voltage Éclatant",
+"folder": "2020 Voltage Éclatant Vivid Voltage",
+"pictures": 203,
+"prints": {
+"Holo": 60,
+"Normal": 125,
+"RR": 12,
+"SR": 6
+},
+"en": "Vivid Voltage",
+"total": 185,
+"tcgdex": "swsh4"
+},
+{
+"id": "swsh1",
+"year": "2020",
+"name": "Épée et Bouclier",
+"folder": "2020 Épée et Bouclier Sword & Shield",
+"pictures": 216,
+"prints": {
+"Holo": 54,
+"Normal": 148,
+"SR": 14
+},
+"en": "Sword & Shield",
+"total": 202,
+"tcgdex": "swsh1"
+},
+{
+"id": "cel25",
+"year": "2021",
+"name": "Célébrations",
+"folder": "2021 Célébrations",
+"pictures": 25,
+"prints": {
+"Holo": 24,
+"SR": 1
+},
+"en": "Celebrations",
+"total": 25,
+"tcgdex": "cel25"
+},
+{
+"id": "swsh4-5",
+"year": "2021",
+"name": "Destinées Radieuses",
+"folder": "2021 Destinées Radieuses Shining Fates",
+"pictures": 73,
+"prints": {
+"Holo": 33,
+"Normal": 39,
+"RR": 1
+},
+"en": "Shining Fates",
+"total": 72,
+"tcgdex": "swsh4.5"
+},
+{
+"id": "swsh8",
+"year": "2021",
+"name": "Poing de Fusion",
+"folder": "2021 Poing de Fusion Fusion Strike",
+"pictures": 284,
+"prints": {
+"Holo": 60,
+"Normal": 204,
+"RR": 10,
+"SR": 10
+},
+"en": "Fusion Strike",
+"total": 264,
+"tcgdex": "swsh8"
+},
+{
+"id": "swsh6",
+"year": "2021",
+"name": "Règne de Glace",
+"folder": "2021 Règne de Glace Chilling Reign",
+"pictures": 233,
+"prints": {
+"Holo": 86,
+"Normal": 112,
+"RR": 20,
+"SR": 15
+},
+"en": "Chilling Reign",
+"total": 198,
+"tcgdex": "swsh6"
+},
+{
+"id": "swsh5",
+"year": "2021",
+"name": "Styles de combat",
+"folder": "2021 Styles de combat Battle Styles",
+"pictures": 183,
+"prints": {
+"Holo": 56,
+"Normal": 107,
+"RR": 12,
+"SR": 8
+},
+"en": "Battle Styles",
+"total": 163,
+"tcgdex": "swsh5"
+},
+{
+"id": "swsh7",
+"year": "2021",
+"name": "Évolution Céleste",
+"folder": "2021 Évolution Céleste Evolving Skies",
+"pictures": 237,
+"prints": {
+"Holo": 90,
+"Normal": 113,
+"RR": 16,
+"SR": 18
+},
+"en": "Evolving Skies",
+"total": 203,
+"tcgdex": "swsh7"
+},
+{
+"id": "swsh10",
+"year": "2022",
+"name": "Astres Radieux",
+"folder": "2022 Astres Radieux Astral Radiance",
+"pictures": 216,
+"prints": {
+"Holo": 81,
+"Normal": 108,
+"RR": 18,
+"SR": 9
+},
+"en": "Astral Radiance",
+"total": 189,
+"tcgdex": "swsh10"
+},
+{
+"id": "swsh11",
+"year": "2022",
+"name": "Origine Perdue",
+"folder": "2022 Origine Perdue Lost Origin",
+"pictures": 217,
+"prints": {
+"Holo": 68,
+"Normal": 128,
+"RR": 15,
+"SR": 6
+},
+"en": "Lost Origin",
+"total": 196,
+"tcgdex": "swsh11"
+},
+{
+"id": "swsh10-5",
+"year": "2022",
+"name": "Pokémon GO",
+"folder": "2022 Pokémon GO",
+"pictures": 88,
+"prints": {
+"Holo": 34,
+"Normal": 44,
+"RR": 7,
+"SR": 3
+},
+"total": 78,
+"tcgdex": "swsh10.5"
+},
+{
+"id": "swsh9",
+"year": "2022",
+"name": "Stars Étincelantes",
+"folder": "2022 Stars Étincelantes Brilliant Stars",
+"pictures": 186,
+"prints": {
+"Holo": 58,
+"Normal": 114,
+"RR": 8,
+"SR": 6
+},
+"en": "Brilliant Stars",
+"total": 172,
+"tcgdex": "swsh9"
+},
+{
+"id": "swsh12",
+"year": "2022",
+"name": "Tempête Argentée",
+"folder": "2022 Tempête Argentée Silver Tempest",
+"pictures": 215,
+"prints": {
+"Holo": 64,
+"Normal": 131,
+"RR": 14,
+"SR": 6
+},
+"en": "Silver Tempest",
+"total": 195,
+"tcgdex": "swsh12"
+},
+{
+"id": "sv03-5",
+"year": "2023",
+"name": "151",
+"folder": "2023 151",
+"pictures": 207,
+"prints": {
+"Holo": 53,
+"IR": 16,
+"Normal": 128,
+"SIR": 7,
+"SR": 3
+},
+"total": 165,
+"tcgdex": "sv03.5"
+},
+{
+"id": "sv04",
+"year": "2023",
+"name": "Faille Paradoxe",
+"folder": "2023 Faille Paradoxe Paradox Rift",
+"pictures": 266,
+"prints": {
+"Holo": 75,
+"IR": 34,
+"Normal": 135,
+"SIR": 15,
+"SR": 7
+},
+"en": "Paradox Rift",
+"total": 182,
+"tcgdex": "sv04"
+},
+{
+"id": "sv03",
+"year": "2023",
+"name": "Flammes Obsidiennes",
+"folder": "2023 Flammes Obsidiennes Obsidian Flames",
+"pictures": 230,
+"prints": {
+"Holo": 36,
+"IR": 12,
+"Normal": 173,
+"SIR": 6,
+"SR": 3
+},
+"en": "Obsidian Flames",
+"total": 197,
+"tcgdex": "sv03"
+},
+{
+"id": "svp",
+"year": "2023",
+"name": "SVP Black Star Promos",
+"folder": "2023 SVP Black Star Promos",
+"pictures": 220,
+"prints": {
+"Holo": 200,
+"Normal": 20
+},
+"total": 225,
+"tcgdex": "svp"
+},
+{
+"id": "swsh12-5",
+"year": "2023",
+"name": "Zénith Suprême",
+"folder": "2023 Zénith Suprême Crown Zenith",
+"pictures": 160,
+"prints": {
+"Holo": 66,
+"Normal": 93,
+"SR": 1
+},
+"en": "Crown Zenith",
+"total": 159,
+"tcgdex": "swsh12.5"
+},
+{
+"id": "sv01",
+"year": "2023",
+"name": "Écarlate et Violet",
+"folder": "2023 Écarlate et Violet Scarlet & Violet",
+"pictures": 258,
+"prints": {
+"Holo": 53,
+"IR": 24,
+"Normal": 165,
+"SIR": 10,
+"SR": 6
+},
+"en": "Scarlet & Violet",
+"total": 198,
+"tcgdex": "sv01"
+},
+{
+"id": "sv02",
+"year": "2023",
+"name": "Évolutions à Paldea",
+"folder": "2023 Évolutions à Paldea Paldea Evolved",
+"pictures": 279,
+"prints": {
+"Holo": 68,
+"IR": 36,
+"Normal": 151,
+"SIR": 15,
+"SR": 9
+},
+"en": "Paldea Evolved",
+"total": 193,
+"tcgdex": "sv02"
+},
+{
+"id": "sv07",
+"year": "2024",
+"name": "Couronne Stellaire",
+"folder": "2024 Couronne Stellaire Stellar Crown",
+"pictures": 175,
+"prints": {
+"Holo": 39,
+"IR": 13,
+"Normal": 114,
+"SIR": 6,
+"SR": 3
+},
+"en": "Stellar Crown",
+"total": 142,
+"tcgdex": "sv07"
+},
+{
+"id": "sv04-5",
+"year": "2024",
+"name": "Destinées de Paldea",
+"folder": "2024 Destinées de Paldea Paldean Fates",
+"pictures": 245,
+"prints": {
+"Holo": 31,
+"IR": 3,
+"Normal": 65,
+"SIR": 8,
+"SR": 6,
+"Shiny": 132
+},
+"en": "Paldean Fates",
+"total": 91,
+"tcgdex": "sv04.5"
+},
+{
+"id": "sv06-5",
+"year": "2024",
+"name": "Fable Nébuleuse",
+"folder": "2024 Fable Nébuleuse Shrouded Fable",
+"pictures": 99,
+"prints": {
+"Holo": 26,
+"IR": 15,
+"Normal": 48,
+"SIR": 5,
+"SR": 5
+},
+"en": "Shrouded Fable",
+"total": 64,
+"tcgdex": "sv06.5"
+},
+{
+"id": "sv05",
+"year": "2024",
+"name": "Forces Temporelles",
+"folder": "2024 Forces Temporelles Temporal Forces",
+"pictures": 218,
+"prints": {
+"Holo": 46,
+"IR": 22,
+"Normal": 134,
+"SIR": 10,
+"SR": 6
+},
+"en": "Temporal Forces",
+"total": 162,
+"tcgdex": "sv05"
+},
+{
+"id": "sv06",
+"year": "2024",
+"name": "Mascarade Crépusculaire",
+"folder": "2024 Mascarade Crépusculaire Twilight Masquerade",
+"pictures": 226,
+"prints": {
+"Holo": 51,
+"IR": 21,
+"Normal": 137,
+"SIR": 11,
+"SR": 6
+},
+"en": "Twilight Masquerade",
+"total": 167,
+"tcgdex": "sv06"
+},
+{
+"id": "sv08",
+"year": "2024",
+"name": "Étincelles Déferlantes",
+"folder": "2024 Étincelles Déferlantes Surging Sparks",
+"pictures": 252,
+"prints": {
+"Holo": 59,
+"IR": 23,
+"Normal": 153,
+"SIR": 11,
+"SR": 6
+},
+"en": "Surging Sparks",
+"total": 191,
+"tcgdex": "sv08"
+},
+{
+"id": "sv09",
+"year": "2025",
+"name": "Aventures Ensemble",
+"folder": "2025 Aventures Ensemble Journey Together",
+"pictures": 190,
+"prints": {
+"Holo": 37,
+"IR": 11,
+"Normal": 133,
+"SIR": 6,
+"SR": 3
+},
+"en": "Journey Together",
+"total": 159,
+"tcgdex": "sv09"
+},
+{
+"id": "sv10-5w",
+"year": "2025",
+"name": "Flamme Blanche",
+"folder": "2025 Flamme Blanche White Flare",
+"pictures": 173,
+"prints": {
+"Holo": 26,
+"IR": 70,
+"Normal": 70,
+"SIR": 7
+},
+"en": "White Flare",
+"total": 86,
+"tcgdex": "sv10.5w"
+},
+{
+"id": "me02",
+"year": "2025",
+"name": "Flammes Fantasmagoriques",
+"folder": "2025 Flammes Fantasmagoriques Phantasmal Flames",
+"pictures": 130,
+"prints": {
+"Holo": 33,
+"IR": 13,
+"Normal": 78,
+"SIR": 5,
+"SR": 1
+},
+"en": "Phantasmal Flames",
+"total": 94,
+"tcgdex": "me02"
+},
+{
+"id": "sv10-5b",
+"year": "2025",
+"name": "Foudre Noire",
+"folder": "2025 Foudre Noire Black Bolt",
+"pictures": 172,
+"prints": {
+"Holo": 24,
+"IR": 69,
+"Normal": 72,
+"SIR": 7
+},
+"en": "Black Bolt",
+"total": 86,
+"tcgdex": "sv10.5b"
+},
+{
+"id": "mep",
+"year": "2025",
+"name": "MEP Black Star Promos",
+"folder": "2025 MEP Black Star Promos",
+"pictures": 108,
+"prints": {
+"Holo": 108
+},
+"total": 108,
+"tcgdex": "mep"
+},
+{
+"id": "me01",
+"year": "2025",
+"name": "Méga-Évolution",
+"folder": "2025 Méga-Évolution",
+"pictures": 188,
+"prints": {
+"Holo": 39,
+"IR": 22,
+"Normal": 115,
+"SIR": 10,
+"SR": 2
+},
+"en": "Mega Evolution",
+"total": 132,
+"tcgdex": "me01"
+},
+{
+"id": "sv10",
+"year": "2025",
+"name": "Rivalités Destinées",
+"folder": "2025 Rivalités Destinées Destined Rivals",
+"pictures": 244,
+"prints": {
+"Holo": 52,
+"IR": 23,
+"Normal": 152,
+"SIR": 11,
+"SR": 6
+},
+"en": "Destined Rivals",
+"total": 182,
+"tcgdex": "sv10"
+},
+{
+"id": "sv08-5",
+"year": "2025",
+"name": "Évolutions Prismatiques",
+"folder": "2025 Évolutions Prismatiques Prismatic Evolutions",
+"pictures": 180,
+"prints": {
+"Holo": 63,
+"Normal": 80,
+"SIR": 32,
+"SR": 5
+},
+"en": "Prismatic Evolutions",
+"total": 131,
+"tcgdex": "sv08.5"
+},
+{
+"id": "30th",
+"year": "2026",
+"name": "30ᵉ Anniversaire",
+"folder": "2026 30ᵉ Anniversaire 30th Celebration",
+"pictures": 161,
+"prints": {
+"Holo": 47,
+"IR": 18,
+"Normal": 86,
+"SIR": 10
+},
+"en": "30th Celebration",
+"total": 128,
+"tcgdex": "30th"
+},
+{
+"id": "me04",
+"year": "2026",
+"name": "Chaos Ascendant",
+"folder": "2026 Chaos Ascendant Chaos Rising",
+"pictures": 122,
+"prints": {
+"Holo": 35,
+"IR": 11,
+"Normal": 69,
+"SIR": 6,
+"SR": 1
+},
+"en": "Chaos Rising",
+"total": 86,
+"tcgdex": "me04"
+},
+{
+"id": "me02-5",
+"year": "2026",
+"name": "Héros Transcendants",
+"folder": "2026 Héros Transcendants Ascended Heroes",
+"pictures": 295,
+"prints": {
+"Holo": 83,
+"IR": 33,
+"Normal": 155,
+"SIR": 22,
+"SR": 2
+},
+"en": "Ascended Heroes",
+"total": 217,
+"tcgdex": "me02.5"
+},
+{
+"id": "me05",
+"year": "2026",
+"name": "Nuit Noire",
+"folder": "2026 Nuit Noire Pitch Black",
+"pictures": 120,
+"prints": {
+"Holo": 34,
+"IR": 11,
+"Normal": 68,
+"SIR": 6,
+"SR": 1
+},
+"en": "Pitch Black",
+"total": 84,
+"tcgdex": "me05"
+},
+{
+"id": "me06",
+"year": "2026",
+"name": "Règne Delta",
+"folder": "2026 Règne Delta Delta Reign",
+"pictures": 141,
+"prints": {
+"IR": 14,
+"Normal": 120,
+"SIR": 6,
+"SR": 1
+},
+"en": "Delta Reign",
+"total": 103,
+"tcgdex": "me06"
+},
+{
+"id": "me03",
+"year": "2026",
+"name": "Équilibre Parfait",
+"folder": "2026 Équilibre Parfait Perfect Order",
+"pictures": 124,
+"prints": {
+"Holo": 28,
+"IR": 11,
+"Normal": 78,
+"SIR": 6,
+"SR": 1
+},
+"en": "Perfect Order",
+"total": 88,
+"tcgdex": "me03"
+}
+]

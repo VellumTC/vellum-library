@@ -1,0 +1,1022 @@
+[
+{
+"id": "sca",
+"year": "2020",
+"name": "搭檔",
+"folder": "2020 搭檔 Buddy",
+"pictures": 135,
+"prints": {
+"Normal": 135
+},
+"en": "Buddy",
+"total": 135,
+"tcgdex": "SCA"
+},
+{
+"id": "s4a",
+"year": "2020",
+"name": "閃色明星V",
+"folder": "2020 閃色明星V Shiny Star V",
+"pictures": 190,
+"prints": {
+"Normal": 190
+},
+"en": "Shiny Star V",
+"total": 190,
+"tcgdex": "S4a"
+},
+{
+"id": "s4",
+"year": "2020",
+"name": "驚天伏特攻擊",
+"folder": "2020 驚天伏特攻擊 Amazing Volt Tackle",
+"pictures": 100,
+"prints": {
+"Normal": 100
+},
+"en": "Amazing Volt Tackle",
+"total": 100,
+"tcgdex": "S4"
+},
+{
+"id": "s8a",
+"year": "2021",
+"name": "25週年收藏款",
+"folder": "2021 25週年收藏款 25th Anniversary Collection",
+"pictures": 33,
+"prints": {
+"Normal": 33
+},
+"en": "25th Anniversary Collection",
+"total": 28,
+"tcgdex": "S8a"
+},
+{
+"id": "sp5",
+"year": "2021",
+"name": "V-UNION",
+"folder": "2021 V-UNION V-UNION Special Card Sets",
+"pictures": 5,
+"prints": {
+"Normal": 5
+},
+"en": "V-UNION Special Card Sets",
+"total": 4,
+"tcgdex": "SP5"
+},
+{
+"id": "s8b",
+"year": "2021",
+"name": "VMAX絕群壓軸",
+"folder": "2021 VMAX絕群壓軸 VMAX Climax",
+"pictures": 181,
+"prints": {
+"Holo": 41,
+"Normal": 140
+},
+"en": "VMAX Climax",
+"total": 184,
+"tcgdex": "S8b"
+},
+{
+"id": "s5i",
+"year": "2021",
+"name": "一撃大師",
+"folder": "2021 一撃大師 Single Strike Master",
+"pictures": 70,
+"prints": {
+"Holo": 17,
+"Normal": 53
+},
+"en": "Single Strike Master",
+"total": 70,
+"tcgdex": "S5I"
+},
+{
+"id": "s6a",
+"year": "2021",
+"name": "伊布英雄",
+"folder": "2021 伊布英雄 Eevee Heroes",
+"pictures": 69,
+"prints": {
+"Normal": 69
+},
+"en": "Eevee Heroes",
+"total": 69,
+"tcgdex": "S6a"
+},
+{
+"id": "s8",
+"year": "2021",
+"name": "匯流藝術",
+"folder": "2021 匯流藝術 Fusion Arts",
+"pictures": 100,
+"prints": {
+"Holo": 22,
+"Normal": 78
+},
+"en": "Fusion Arts",
+"total": 100,
+"tcgdex": "S8"
+},
+{
+"id": "sh",
+"year": "2021",
+"name": "寶可夢卡牌家庭組合",
+"folder": "2021 寶可夢卡牌家庭組合 Pokémon Card Family Set",
+"pictures": 59,
+"prints": {
+"Normal": 59
+},
+"en": "Pokémon Card Family Set",
+"total": 38,
+"tcgdex": "SH"
+},
+{
+"id": "scd",
+"year": "2021",
+"name": "強大",
+"folder": "2021 強大 Great Power",
+"pictures": 159,
+"prints": {
+"Normal": 159
+},
+"en": "Great Power",
+"total": 159,
+"tcgdex": "SCD"
+},
+{
+"id": "scb",
+"year": "2021",
+"name": "挑戰",
+"folder": "2021 挑戰 Challenge",
+"pictures": 156,
+"prints": {
+"Normal": 156
+},
+"en": "Challenge",
+"total": 156,
+"tcgdex": "SCB"
+},
+{
+"id": "s7d",
+"year": "2021",
+"name": "摩天巔峰",
+"folder": "2021 摩天巔峰 Skyscraping Perfection",
+"pictures": 67,
+"prints": {
+"Holo": 17,
+"Normal": 50
+},
+"en": "Skyscraping Perfection",
+"total": 67,
+"tcgdex": "S7D"
+},
+{
+"id": "s6k",
+"year": "2021",
+"name": "漆黑幽魂",
+"folder": "2021 漆黑幽魂 Jet-Black Spirit",
+"pictures": 70,
+"prints": {
+"Holo": 17,
+"Normal": 53
+},
+"en": "Jet-Black Spirit",
+"total": 70,
+"tcgdex": "S6K"
+},
+{
+"id": "s7r",
+"year": "2021",
+"name": "蒼空烈流",
+"folder": "2021 蒼空烈流 Blue Sky Stream",
+"pictures": 67,
+"prints": {
+"Normal": 67
+},
+"en": "Blue Sky Stream",
+"total": 67,
+"tcgdex": "S7R"
+},
+{
+"id": "s5r",
+"year": "2021",
+"name": "連撃大師",
+"folder": "2021 連撃大師 Rapid Strike Master",
+"pictures": 70,
+"prints": {
+"Holo": 17,
+"Normal": 53
+},
+"en": "Rapid Strike Master",
+"total": 70,
+"tcgdex": "S5R"
+},
+{
+"id": "scc",
+"year": "2021",
+"name": "進化",
+"folder": "2021 進化 Evolution",
+"pictures": 171,
+"prints": {
+"Normal": 171
+},
+"en": "Evolution",
+"total": 172,
+"tcgdex": "SCC"
+},
+{
+"id": "s6h",
+"year": "2021",
+"name": "銀白戰槍",
+"folder": "2021 銀白戰槍 Silver Lance",
+"pictures": 70,
+"prints": {
+"Holo": 17,
+"Normal": 53
+},
+"en": "Silver Lance",
+"total": 70,
+"tcgdex": "S6H"
+},
+{
+"id": "s5a",
+"year": "2021",
+"name": "雙璧戰士",
+"folder": "2021 雙璧戰士 Matchless Fighters",
+"pictures": 70,
+"prints": {
+"Normal": 70
+},
+"en": "Matchless Fighters",
+"total": 70,
+"tcgdex": "S5a"
+},
+{
+"id": "s10b",
+"year": "2022",
+"name": "Pokémon GO",
+"folder": "2022 Pokémon GO",
+"pictures": 79,
+"prints": {
+"Normal": 79
+},
+"total": 71,
+"tcgdex": "S10b"
+},
+{
+"id": "spd",
+"year": "2022",
+"name": "VSTAR&VMAX 高級牌組 代歐奇希斯",
+"folder": "2022 VSTAR&VMAX 高級牌組 代歐奇希斯 VSTAR & VMAX High-Class Deck Deoxys",
+"pictures": 20,
+"prints": {
+"Normal": 20
+},
+"en": "VSTAR & VMAX High-Class Deck Deoxys",
+"total": 20,
+"tcgdex": "SPD"
+},
+{
+"id": "spz",
+"year": "2022",
+"name": "VSTAR&VMAX 高級牌組 捷拉奧拉",
+"folder": "2022 VSTAR&VMAX 高級牌組 捷拉奧拉 VSTAR & VMAX High-Class Deck Zeraora",
+"pictures": 20,
+"prints": {
+"Normal": 20
+},
+"en": "VSTAR & VMAX High-Class Deck Zeraora",
+"total": 20,
+"tcgdex": "SPZ"
+},
+{
+"id": "sp6",
+"year": "2022",
+"name": "VSTAR特別組合",
+"folder": "2022 VSTAR特別組合 VSTAR Special Set",
+"pictures": 6,
+"prints": {
+"Normal": 6
+},
+"en": "VSTAR Special Set",
+"total": 6,
+"tcgdex": "SP6"
+},
+{
+"id": "si",
+"year": "2022",
+"name": "初階牌組100",
+"folder": "2022 初階牌組100 Starter Deck 100",
+"pictures": 422,
+"prints": {
+"Normal": 422
+},
+"en": "Starter Deck 100",
+"total": 414,
+"tcgdex": "SI"
+},
+{
+"id": "sn",
+"year": "2022",
+"name": "初階牌組100 特別版",
+"folder": "2022 初階牌組100 特別版 Starter Deck 100 Special Edition",
+"pictures": 25,
+"prints": {
+"Normal": 25
+},
+"en": "Starter Deck 100 Special Edition",
+"total": 24,
+"tcgdex": "SN"
+},
+{
+"id": "sdl",
+"year": "2022",
+"name": "噴火龍",
+"folder": "2022 噴火龍 Charizard",
+"pictures": 21,
+"prints": {
+"Normal": 21
+},
+"en": "Charizard",
+"total": 21,
+"tcgdex": "SDL"
+},
+{
+"id": "s12a",
+"year": "2022",
+"name": "天地萬物VSTAR",
+"folder": "2022 天地萬物VSTAR VSTAR Universe",
+"pictures": 250,
+"prints": {
+"Holo": 59,
+"IR": 37,
+"Normal": 119,
+"SIR": 35
+},
+"en": "VSTAR Universe",
+"total": 172,
+"tcgdex": "S12a"
+},
+{
+"id": "s11",
+"year": "2022",
+"name": "失落深淵",
+"folder": "2022 失落深淵 Lost Abyss",
+"pictures": 100,
+"prints": {
+"Holo": 22,
+"Normal": 78
+},
+"en": "Lost Abyss",
+"total": 100,
+"tcgdex": "S11"
+},
+{
+"id": "s9a",
+"year": "2022",
+"name": "對戰地區",
+"folder": "2022 對戰地區 Battle Region",
+"pictures": 67,
+"prints": {
+"Holo": 22,
+"Normal": 45
+},
+"en": "Battle Region",
+"total": 67,
+"tcgdex": "S9a"
+},
+{
+"id": "s12",
+"year": "2022",
+"name": "思維激盪",
+"folder": "2022 思維激盪 Paradigm Trigger",
+"pictures": 114,
+"prints": {
+"Holo": 38,
+"Normal": 76
+},
+"en": "Paradigm Trigger",
+"total": 98,
+"tcgdex": "S12"
+},
+{
+"id": "s9",
+"year": "2022",
+"name": "星星誕生",
+"folder": "2022 星星誕生 Star Birth",
+"pictures": 100,
+"prints": {
+"Holo": 22,
+"Normal": 78
+},
+"en": "Star Birth",
+"total": 100,
+"tcgdex": "S9"
+},
+{
+"id": "s10d",
+"year": "2022",
+"name": "時間觀察者",
+"folder": "2022 時間觀察者 Time Gazer",
+"pictures": 67,
+"prints": {
+"Normal": 67
+},
+"en": "Time Gazer",
+"total": 67,
+"tcgdex": "S10D"
+},
+{
+"id": "s11a",
+"year": "2022",
+"name": "白熱奧祕",
+"folder": "2022 白熱奧祕 Incandescent Arcana",
+"pictures": 68,
+"prints": {
+"Holo": 22,
+"Normal": 46
+},
+"en": "Incandescent Arcana",
+"total": 68,
+"tcgdex": "S11a"
+},
+{
+"id": "sdp",
+"year": "2022",
+"name": "皮卡丘",
+"folder": "2022 皮卡丘 Pikachu",
+"pictures": 22,
+"prints": {
+"Normal": 22
+},
+"en": "Pikachu",
+"total": 22,
+"tcgdex": "SDP"
+},
+{
+"id": "s10p",
+"year": "2022",
+"name": "空間魔術師",
+"folder": "2022 空間魔術師 Space Juggler",
+"pictures": 67,
+"prints": {
+"Holo": 17,
+"Normal": 50
+},
+"en": "Space Juggler",
+"total": 67,
+"tcgdex": "S10P"
+},
+{
+"id": "sj",
+"year": "2022",
+"name": "藏瑪然特VS無極汰那",
+"folder": "2022 藏瑪然特VS無極汰那 Zamazenta vs Eternatus",
+"pictures": 30,
+"prints": {
+"Normal": 30
+},
+"en": "Zamazenta vs Eternatus",
+"total": 28,
+"tcgdex": "SJ"
+},
+{
+"id": "sll",
+"year": "2022",
+"name": "起始組合VSTAR 路卡利歐",
+"folder": "2022 起始組合VSTAR 路卡利歐 Starter Set VSTAR Lucario",
+"pictures": 22,
+"prints": {
+"Normal": 22
+},
+"en": "Starter Set VSTAR Lucario",
+"total": 21,
+"tcgdex": "SLL"
+},
+{
+"id": "sld",
+"year": "2022",
+"name": "起始組合VSTAR 達克萊伊",
+"folder": "2022 起始組合VSTAR 達克萊伊 Starter Set VSTAR Darkrai",
+"pictures": 21,
+"prints": {
+"Normal": 21
+},
+"en": "Starter Set VSTAR Darkrai",
+"total": 20,
+"tcgdex": "SLD"
+},
+{
+"id": "sdm",
+"year": "2022",
+"name": "超夢",
+"folder": "2022 超夢 Mewtwo",
+"pictures": 22,
+"prints": {
+"Normal": 22
+},
+"en": "Mewtwo",
+"total": 22,
+"tcgdex": "SDM"
+},
+{
+"id": "sk",
+"year": "2022",
+"name": "頂級訓練家收藏箱 VSTAR",
+"folder": "2022 頂級訓練家收藏箱 VSTAR Elite Trainer Box VSTAR",
+"pictures": 30,
+"prints": {
+"Normal": 30
+},
+"en": "Elite Trainer Box VSTAR",
+"total": 30,
+"tcgdex": "SK"
+},
+{
+"id": "s10a",
+"year": "2022",
+"name": "黑暗亡靈",
+"folder": "2022 黑暗亡靈 Dark Phantasma",
+"pictures": 71,
+"prints": {
+"Holo": 22,
+"Normal": 49
+},
+"en": "Dark Phantasma",
+"total": 71,
+"tcgdex": "S10a"
+},
+{
+"id": "svd",
+"year": "2023",
+"name": "ex初階牌組",
+"folder": "2023 ex初階牌組 ex Starter Deck",
+"pictures": 147,
+"prints": {
+"Normal": 147
+},
+"en": "ex Starter Deck",
+"total": 139,
+"tcgdex": "SVD"
+},
+{
+"id": "svp1",
+"year": "2023",
+"name": "ex特別組合",
+"folder": "2023 ex特別組合 ex Special Set",
+"pictures": 7,
+"prints": {
+"Normal": 7
+},
+"en": "ex Special Set",
+"total": 7,
+"tcgdex": "SVP1"
+},
+{
+"id": "sv1a",
+"year": "2023",
+"name": "三連音爆",
+"folder": "2023 三連音爆 Triplet Beat",
+"pictures": 73,
+"prints": {
+"Holo": 14,
+"Normal": 59
+},
+"en": "Triplet Beat",
+"total": 73,
+"tcgdex": "SV1a"
+},
+{
+"id": "sv2p",
+"year": "2023",
+"name": "冰雪險境",
+"folder": "2023 冰雪險境 Snow Hazard",
+"pictures": 71,
+"prints": {
+"Holo": 14,
+"Normal": 57
+},
+"en": "Snow Hazard",
+"total": 71,
+"tcgdex": "SV2P"
+},
+{
+"id": "sv4k",
+"year": "2023",
+"name": "古代咆哮",
+"folder": "2023 古代咆哮 Ancient Roar",
+"pictures": 66,
+"prints": {
+"Holo": 14,
+"Normal": 52
+},
+"en": "Ancient Roar",
+"total": 66,
+"tcgdex": "SV4K"
+},
+{
+"id": "sv2a",
+"year": "2023",
+"name": "寶可夢卡牌151",
+"folder": "2023 寶可夢卡牌151 Pokémon Card 151",
+"pictures": 207,
+"prints": {
+"Holo": 53,
+"IR": 18,
+"Normal": 128,
+"SIR": 8
+},
+"en": "Pokémon Card 151",
+"total": 165,
+"tcgdex": "SV2a"
+},
+{
+"id": "sv4m",
+"year": "2023",
+"name": "未來閃光",
+"folder": "2023 未來閃光 Future Flash",
+"pictures": 66,
+"prints": {
+"Holo": 14,
+"Normal": 52
+},
+"en": "Future Flash",
+"total": 66,
+"tcgdex": "SV4M"
+},
+{
+"id": "sv1s",
+"year": "2023",
+"name": "朱ex",
+"folder": "2023 朱ex Scarlet ex",
+"pictures": 78,
+"prints": {
+"Holo": 14,
+"Normal": 64
+},
+"en": "Scarlet ex",
+"total": 78,
+"tcgdex": "SV1S"
+},
+{
+"id": "sv3a",
+"year": "2023",
+"name": "激狂駭浪",
+"folder": "2023 激狂駭浪 Raging Surf",
+"pictures": 89,
+"prints": {
+"Holo": 41,
+"Normal": 48
+},
+"en": "Raging Surf",
+"total": 62,
+"tcgdex": "SV3a"
+},
+{
+"id": "svf",
+"year": "2023",
+"name": "牌組構築BOX 黯焰支配者",
+"folder": "2023 牌組構築BOX 黯焰支配者 Deck Build Box Ruler of the Black Flame",
+"pictures": 46,
+"prints": {
+"Normal": 46
+},
+"en": "Deck Build Box Ruler of the Black Flame",
+"total": 38,
+"tcgdex": "SVF"
+},
+{
+"id": "svc",
+"year": "2023",
+"name": "皮卡丘特別組合",
+"folder": "2023 皮卡丘特別組合 Pikachu Special Set",
+"pictures": 22,
+"prints": {
+"Normal": 22
+},
+"en": "Pikachu Special Set",
+"total": 21,
+"tcgdex": "SVC"
+},
+{
+"id": "sv2d",
+"year": "2023",
+"name": "碟旋暴擊",
+"folder": "2023 碟旋暴擊 Clay Burst",
+"pictures": 71,
+"prints": {
+"Holo": 14,
+"Normal": 57
+},
+"en": "Clay Burst",
+"total": 71,
+"tcgdex": "SV2D"
+},
+{
+"id": "sv1v",
+"year": "2023",
+"name": "紫ex",
+"folder": "2023 紫ex Violet ex",
+"pictures": 78,
+"prints": {
+"Holo": 14,
+"Normal": 64
+},
+"en": "Violet ex",
+"total": 78,
+"tcgdex": "SV1V"
+},
+{
+"id": "sval",
+"year": "2023",
+"name": "起始組合ex 呆火鱷&電龍 ex",
+"folder": "2023 起始組合ex 呆火鱷&電龍 ex Starter Set ex Fuecoco & Ampharos ex",
+"pictures": 23,
+"prints": {
+"Normal": 23
+},
+"en": "Starter Set ex Fuecoco & Ampharos ex",
+"total": 21,
+"tcgdex": "SVAL"
+},
+{
+"id": "svam",
+"year": "2023",
+"name": "起始組合ex 新葉喵&路卡利歐 ex",
+"folder": "2023 起始組合ex 新葉喵&路卡利歐 ex Starter Set ex Sprigatito & Lucario ex",
+"pictures": 25,
+"prints": {
+"Normal": 25
+},
+"en": "Starter Set ex Sprigatito & Lucario ex",
+"total": 23,
+"tcgdex": "SVAM"
+},
+{
+"id": "svaw",
+"year": "2023",
+"name": "起始組合ex 潤水鴨&謎擬Ｑ ex",
+"folder": "2023 起始組合ex 潤水鴨&謎擬Ｑ ex Starter Set ex Quaxly & Mimikyu ex",
+"pictures": 25,
+"prints": {
+"Normal": 25
+},
+"en": "Starter Set ex Quaxly & Mimikyu ex",
+"total": 23,
+"tcgdex": "SVAW"
+},
+{
+"id": "svem",
+"year": "2023",
+"name": "超夢ex",
+"folder": "2023 超夢ex Mewtwo ex",
+"pictures": 21,
+"prints": {
+"Normal": 21
+},
+"en": "Mewtwo ex",
+"total": 20,
+"tcgdex": "SVEM"
+},
+{
+"id": "sv4a",
+"year": "2023",
+"name": "閃色寶藏ex",
+"folder": "2023 閃色寶藏ex Shiny Treasure ex",
+"pictures": 314,
+"prints": {
+"Holo": 183,
+"Normal": 131
+},
+"en": "Shiny Treasure ex",
+"total": 190,
+"tcgdex": "SV4a"
+},
+{
+"id": "svb",
+"year": "2023",
+"name": "頂級訓練家收藏箱ex",
+"folder": "2023 頂級訓練家收藏箱ex Elite Trainer Box ex",
+"pictures": 36,
+"prints": {
+"Normal": 36
+},
+"en": "Elite Trainer Box ex",
+"total": 28,
+"tcgdex": "SVB"
+},
+{
+"id": "svel",
+"year": "2023",
+"name": "骨紋巨聲鱷ex",
+"folder": "2023 骨紋巨聲鱷ex Skeledirge ex",
+"pictures": 21,
+"prints": {
+"Normal": 21
+},
+"en": "Skeledirge ex",
+"total": 20,
+"tcgdex": "SVEL"
+},
+{
+"id": "sv3",
+"year": "2023",
+"name": "黯焰支配者",
+"folder": "2023 黯焰支配者 Ruler of the Black Flame",
+"pictures": 138,
+"prints": {
+"Holo": 48,
+"Normal": 90
+},
+"en": "Ruler of the Black Flame",
+"total": 108,
+"tcgdex": "SV3"
+},
+{
+"id": "svhk",
+"year": "2024",
+"name": "古代故勒頓ex",
+"folder": "2024 古代故勒頓ex Ancient Koraidon ex",
+"pictures": 24,
+"prints": {
+"Normal": 24
+},
+"en": "Ancient Koraidon ex",
+"total": 22,
+"tcgdex": "SVHK"
+},
+{
+"id": "sv8a",
+"year": "2024",
+"name": "太晶慶典ex",
+"folder": "2024 太晶慶典ex Terastal Festival ex",
+"pictures": 237,
+"prints": {
+"Holo": 35,
+"Normal": 202
+},
+"en": "Terastal Festival ex",
+"total": 187,
+"tcgdex": "SV8a"
+},
+{
+"id": "sv7",
+"year": "2024",
+"name": "星晶奇跡",
+"folder": "2024 星晶奇跡 Stellar Miracle",
+"pictures": 132,
+"prints": {
+"Holo": 17,
+"Normal": 115
+},
+"en": "Stellar Miracle",
+"total": 102,
+"tcgdex": "SV7"
+},
+{
+"id": "svhm",
+"year": "2024",
+"name": "未來密勒頓ex",
+"folder": "2024 未來密勒頓ex Future Miraidon ex",
+"pictures": 24,
+"prints": {
+"Normal": 24
+},
+"en": "Future Miraidon ex",
+"total": 22,
+"tcgdex": "SVHM"
+},
+{
+"id": "sv7a",
+"year": "2024",
+"name": "樂園騰龍",
+"folder": "2024 樂園騰龍 Paradise Dragona",
+"pictures": 64,
+"prints": {
+"Holo": 13,
+"Normal": 51
+},
+"en": "Paradise Dragona",
+"total": 64,
+"tcgdex": "SV7a"
+},
+{
+"id": "sv5k",
+"year": "2024",
+"name": "狂野之力",
+"folder": "2024 狂野之力 Wild Force",
+"pictures": 46,
+"prints": {
+"Holo": 13,
+"IR": 10,
+"Normal": 18,
+"SIR": 5
+},
+"en": "Wild Force",
+"total": 71,
+"tcgdex": "SV5K"
+},
+{
+"id": "sv5m",
+"year": "2024",
+"name": "異度審判",
+"folder": "2024 異度審判 Cyber Judge",
+"pictures": 97,
+"prints": {
+"Holo": 25,
+"IR": 12,
+"Normal": 55,
+"SIR": 5
+},
+"en": "Cyber Judge",
+"total": 71,
+"tcgdex": "SV5M"
+},
+{
+"id": "sv5a",
+"year": "2024",
+"name": "緋紅薄霧",
+"folder": "2024 緋紅薄霧 Crimson Haze",
+"pictures": 66,
+"prints": {
+"Holo": 16,
+"Normal": 50
+},
+"en": "Crimson Haze",
+"total": 66,
+"tcgdex": "SV5a"
+},
+{
+"id": "sv6",
+"year": "2024",
+"name": "變幻假面",
+"folder": "2024 變幻假面 Mask of Change",
+"pictures": 130,
+"prints": {
+"Holo": 31,
+"IR": 12,
+"Normal": 81,
+"SIR": 6
+},
+"en": "Mask of Change",
+"total": 101,
+"tcgdex": "SV6"
+},
+{
+"id": "sv8",
+"year": "2024",
+"name": "超電突圍",
+"folder": "2024 超電突圍 Super Electric Breaker",
+"pictures": 106,
+"prints": {
+"Holo": 19,
+"Normal": 87
+},
+"en": "Super Electric Breaker",
+"total": 106,
+"tcgdex": "SV8"
+},
+{
+"id": "sv9",
+"year": "2025",
+"name": "對戰搭檔",
+"folder": "2025 對戰搭檔 Battle Partners",
+"pictures": 100,
+"prints": {
+"Holo": 18,
+"Normal": 82
+},
+"en": "Battle Partners",
+"total": 100,
+"tcgdex": "SV9"
+},
+{
+"id": "sv10",
+"year": "2025",
+"name": "火箭隊的榮耀",
+"folder": "2025 火箭隊的榮耀 Glory of Team Rocket",
+"pictures": 98,
+"prints": {
+"Holo": 18,
+"Normal": 80
+},
+"en": "Glory of Team Rocket",
+"total": 98,
+"tcgdex": "SV10"
+},
+{
+"id": "sv9a",
+"year": "2025",
+"name": "熱風競技場",
+"folder": "2025 熱風競技場 Heat Wave Arena",
+"pictures": 92,
+"prints": {
+"Normal": 92
+},
+"en": "Heat Wave Arena",
+"total": 63,
+"tcgdex": "SV9a"
+}
+]

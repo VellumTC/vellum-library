@@ -1,0 +1,379 @@
+[
+{
+"id": "s5i",
+"year": "2021",
+"name": "มาสเตอร์จู่โจมครั้งเดียว",
+"folder": "2021 มาสเตอร์จู่โจมครั้งเดียว Single Strike Master",
+"pictures": 68,
+"prints": {
+"Holo": 15,
+"Normal": 53
+},
+"en": "Single Strike Master",
+"total": 70,
+"tcgdex": "S5I"
+},
+{
+"id": "s5r",
+"year": "2021",
+"name": "มาสเตอร์จู่โจมต่อเนื่อง",
+"folder": "2021 มาสเตอร์จู่โจมต่อเนื่อง Rapid Strike Master",
+"pictures": 59,
+"prints": {
+"Holo": 17,
+"Normal": 42
+},
+"en": "Rapid Strike Master",
+"total": 70,
+"tcgdex": "S5R"
+},
+{
+"id": "s5a",
+"year": "2021",
+"name": "สองยอดนักสู้",
+"folder": "2021 สองยอดนักสู้ Matchless Fighters",
+"pictures": 69,
+"prints": {
+"Normal": 69
+},
+"en": "Matchless Fighters",
+"total": 70,
+"tcgdex": "S5a"
+},
+{
+"id": "s12a",
+"year": "2022",
+"name": "จักรวาลแห่งVSTAR",
+"folder": "2022 จักรวาลแห่งVSTAR VSTAR Universe",
+"pictures": 172,
+"prints": {
+"Holo": 53,
+"Normal": 119
+},
+"en": "VSTAR Universe",
+"total": 172,
+"tcgdex": "S12a"
+},
+{
+"id": "s12",
+"year": "2022",
+"name": "ปฐมบทแห่งยุคใหม่",
+"folder": "2022 ปฐมบทแห่งยุคใหม่ Paradigm Trigger",
+"pictures": 98,
+"prints": {
+"Holo": 22,
+"Normal": 76
+},
+"en": "Paradigm Trigger",
+"total": 98,
+"tcgdex": "S12"
+},
+{
+"id": "s10a",
+"year": "2022",
+"name": "อันธการลวงตา",
+"folder": "2022 อันธการลวงตา Dark Phantasma",
+"pictures": 8,
+"prints": {
+"Holo": 2,
+"Normal": 6
+},
+"en": "Dark Phantasma",
+"total": 71,
+"tcgdex": "S10a"
+},
+{
+"id": "svds",
+"year": "2023",
+"name": "ex คอมแพกต์เด็ค",
+"folder": "2023 ex คอมแพกต์เด็ค ex Compact Deck",
+"pictures": 171,
+"prints": {
+"Normal": 171
+},
+"en": "ex Compact Deck",
+"total": 163,
+"tcgdex": "SVDs"
+},
+{
+"id": "sv3a",
+"year": "2023",
+"name": "คลื่นพิโรธ",
+"folder": "2023 คลื่นพิโรธ Raging Surf",
+"pictures": 89,
+"prints": {
+"Holo": 41,
+"Normal": 48
+},
+"en": "Raging Surf",
+"total": 62,
+"tcgdex": "SV3a"
+},
+{
+"id": "sv1a",
+"year": "2023",
+"name": "ทริปเปิลบีต",
+"folder": "2023 ทริปเปิลบีต Triplet Beat",
+"pictures": 73,
+"prints": {
+"Holo": 14,
+"Normal": 59
+},
+"en": "Triplet Beat",
+"total": 73,
+"tcgdex": "SV1a"
+},
+{
+"id": "sv4m",
+"year": "2023",
+"name": "ประกายแสงจากอนาคต",
+"folder": "2023 ประกายแสงจากอนาคต Future Flash",
+"pictures": 92,
+"prints": {
+"Holo": 40,
+"Normal": 52
+},
+"en": "Future Flash",
+"total": 66,
+"tcgdex": "SV4M"
+},
+{
+"id": "sv3",
+"year": "2023",
+"name": "ราชาแห่งเพลิงกาฬ",
+"folder": "2023 ราชาแห่งเพลิงกาฬ Ruler of the Black Flame",
+"pictures": 138,
+"prints": {
+"Holo": 48,
+"Normal": 90
+},
+"en": "Ruler of the Black Flame",
+"total": 108,
+"tcgdex": "SV3"
+},
+{
+"id": "sv1s",
+"year": "2023",
+"name": "สการ์เล็ต ex",
+"folder": "2023 สการ์เล็ต ex Scarlet ex",
+"pictures": 78,
+"prints": {
+"Holo": 14,
+"Normal": 64
+},
+"en": "Scarlet ex",
+"total": 78,
+"tcgdex": "SV1S"
+},
+{
+"id": "sv2p",
+"year": "2023",
+"name": "สโนว์ฮาซาร์ด",
+"folder": "2023 สโนว์ฮาซาร์ด Snow Hazard",
+"pictures": 71,
+"prints": {
+"Holo": 14,
+"Normal": 57
+},
+"en": "Snow Hazard",
+"total": 71,
+"tcgdex": "SV2P"
+},
+{
+"id": "sv2d",
+"year": "2023",
+"name": "เคลย์เบิสต์",
+"folder": "2023 เคลย์เบิสต์ Clay Burst",
+"pictures": 71,
+"prints": {
+"Holo": 14,
+"Normal": 57
+},
+"en": "Clay Burst",
+"total": 71,
+"tcgdex": "SV2D"
+},
+{
+"id": "sv4k",
+"year": "2023",
+"name": "เสียงคำรามจากอดีต",
+"folder": "2023 เสียงคำรามจากอดีต Ancient Roar",
+"pictures": 92,
+"prints": {
+"Holo": 40,
+"Normal": 52
+},
+"en": "Ancient Roar",
+"total": 66,
+"tcgdex": "SV4K"
+},
+{
+"id": "sv2a",
+"year": "2023",
+"name": "โปเกมอนการ์ด 151",
+"folder": "2023 โปเกมอนการ์ด 151 Pokémon Card 151",
+"pictures": 207,
+"prints": {
+"Holo": 53,
+"IR": 18,
+"Normal": 128,
+"SIR": 8
+},
+"en": "Pokémon Card 151",
+"total": 165,
+"tcgdex": "SV2a"
+},
+{
+"id": "sv1v",
+"year": "2023",
+"name": "ไวโอเล็ต ex",
+"folder": "2023 ไวโอเล็ต ex Violet ex",
+"pictures": 78,
+"prints": {
+"Holo": 14,
+"Normal": 64
+},
+"en": "Violet ex",
+"total": 78,
+"tcgdex": "SV1V"
+},
+{
+"id": "sv5m",
+"year": "2024",
+"name": "ตุลาการไซเบอร์",
+"folder": "2024 ตุลาการไซเบอร์ Cyber Judge",
+"pictures": 97,
+"prints": {
+"Holo": 25,
+"IR": 12,
+"Normal": 55,
+"SIR": 5
+},
+"en": "Cyber Judge",
+"total": 71,
+"tcgdex": "SV5M"
+},
+{
+"id": "svhm",
+"year": "2024",
+"name": "มิไรดอนex อนาคต",
+"folder": "2024 มิไรดอนex อนาคต Future Miraidon ex",
+"pictures": 24,
+"prints": {
+"Normal": 24
+},
+"en": "Future Miraidon ex",
+"total": 22,
+"tcgdex": "SVHM"
+},
+{
+"id": "sv8s",
+"year": "2024",
+"name": "สเตลลาร์สายฟ้าฟาด",
+"folder": "2024 สเตลลาร์สายฟ้าฟาด Stellar Lightning Strike",
+"pictures": 182,
+"prints": {
+"Normal": 182
+},
+"en": "Stellar Lightning Strike",
+"total": 182,
+"tcgdex": "SV8s"
+},
+{
+"id": "sv5a",
+"year": "2024",
+"name": "หมอกสีชาด",
+"folder": "2024 หมอกสีชาด Crimson Haze",
+"pictures": 66,
+"prints": {
+"Holo": 16,
+"Normal": 50
+},
+"en": "Crimson Haze",
+"total": 66,
+"tcgdex": "SV5a"
+},
+{
+"id": "sv5k",
+"year": "2024",
+"name": "อำนาจอนารยะ",
+"folder": "2024 อำนาจอนารยะ Wild Force",
+"pictures": 46,
+"prints": {
+"Holo": 13,
+"IR": 10,
+"Normal": 18,
+"SIR": 5
+},
+"en": "Wild Force",
+"total": 71,
+"tcgdex": "SV5K"
+},
+{
+"id": "sv7s",
+"year": "2024",
+"name": "แสงนำทางแห่งสเตลลาร์",
+"folder": "2024 แสงนำทางแห่งสเตลลาร์ Stellar Guiding Light",
+"pictures": 223,
+"prints": {
+"Normal": 223
+},
+"en": "Stellar Guiding Light",
+"total": 166,
+"tcgdex": "SV7s"
+},
+{
+"id": "svhk",
+"year": "2024",
+"name": "โคไรดอนex โบราณ",
+"folder": "2024 โคไรดอนex โบราณ Ancient Koraidon ex",
+"pictures": 24,
+"prints": {
+"Normal": 24
+},
+"en": "Ancient Koraidon ex",
+"total": 22,
+"tcgdex": "SVHK"
+},
+{
+"id": "sv4a",
+"year": "2024",
+"name": "ไชนีเทรเชอร์ex",
+"folder": "2024 ไชนีเทรเชอร์ex Shiny Treasure ex",
+"pictures": 150,
+"prints": {
+"Holo": 19,
+"Normal": 131
+},
+"en": "Shiny Treasure ex",
+"total": 190,
+"tcgdex": "SV4a"
+},
+{
+"id": "sv9s",
+"year": "2025",
+"name": "สายใยแห่งโชคชะตา",
+"folder": "2025 สายใยแห่งโชคชะตา Threads of Fate",
+"pictures": 185,
+"prints": {
+"Normal": 185
+},
+"en": "Threads of Fate",
+"total": 139,
+"tcgdex": "SV9s"
+},
+{
+"id": "sv8a",
+"year": "2025",
+"name": "เทศกาลเทรัสตัลex",
+"folder": "2025 เทศกาลเทรัสตัลex Terastal Festival ex",
+"pictures": 187,
+"prints": {
+"Holo": 35,
+"Normal": 152
+},
+"en": "Terastal Festival ex",
+"total": 187,
+"tcgdex": "SV8a"
+}
+]

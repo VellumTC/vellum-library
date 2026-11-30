@@ -1,0 +1,270 @@
+[
+{
+"id": "svds",
+"year": "2023",
+"name": "Deck Ringkas ex",
+"folder": "2023 Deck Ringkas ex ex Compact Deck",
+"pictures": 171,
+"prints": {
+"Normal": 171
+},
+"en": "ex Compact Deck",
+"total": 163,
+"tcgdex": "SVDs"
+},
+{
+"id": "sval",
+"year": "2023",
+"name": "Fuecoco & Ampharos ex",
+"folder": "2023 Fuecoco & Ampharos ex Starter Set ex Fuecoco & Ampharos ex",
+"pictures": 23,
+"prints": {
+"Normal": 23
+},
+"en": "Starter Set ex Fuecoco & Ampharos ex",
+"total": 21,
+"tcgdex": "SVAL"
+},
+{
+"id": "sv1a",
+"year": "2023",
+"name": "Hantaman Triplet",
+"folder": "2023 Hantaman Triplet Triplet Beat",
+"pictures": 73,
+"prints": {
+"Holo": 14,
+"Normal": 59
+},
+"en": "Triplet Beat",
+"total": 73,
+"tcgdex": "SV1a"
+},
+{
+"id": "sv2a",
+"year": "2023",
+"name": "Kartu Pokémon 151",
+"folder": "2023 Kartu Pokémon 151 Pokémon Card 151",
+"pictures": 207,
+"prints": {
+"Holo": 53,
+"IR": 18,
+"Normal": 128,
+"SIR": 8
+},
+"en": "Pokémon Card 151",
+"total": 165,
+"tcgdex": "SV2a"
+},
+{
+"id": "sv3s",
+"year": "2023",
+"name": "Kilau Hitam",
+"folder": "2023 Kilau Hitam Black Shine",
+"pictures": 227,
+"prints": {
+"Normal": 227
+},
+"en": "Black Shine",
+"total": 170,
+"tcgdex": "SV3s"
+},
+{
+"id": "sv2d",
+"year": "2023",
+"name": "Letusan Tanah",
+"folder": "2023 Letusan Tanah Clay Burst",
+"pictures": 71,
+"prints": {
+"Holo": 14,
+"Normal": 57
+},
+"en": "Clay Burst",
+"total": 71,
+"tcgdex": "SV2D"
+},
+{
+"id": "sv2p",
+"year": "2023",
+"name": "Mara Bahaya Salju",
+"folder": "2023 Mara Bahaya Salju Snow Hazard",
+"pictures": 71,
+"prints": {
+"Holo": 14,
+"Normal": 57
+},
+"en": "Snow Hazard",
+"total": 71,
+"tcgdex": "SV2P"
+},
+{
+"id": "sv4s",
+"year": "2023",
+"name": "Pertemuan Paradoks",
+"folder": "2023 Pertemuan Paradoks Paradox Encounter",
+"pictures": 184,
+"prints": {
+"Normal": 184
+},
+"en": "Paradox Encounter",
+"total": 132,
+"tcgdex": "SV4s"
+},
+{
+"id": "svaw",
+"year": "2023",
+"name": "Quaxly & Mimikyu ex",
+"folder": "2023 Quaxly & Mimikyu ex Starter Set ex Quaxly & Mimikyu ex",
+"pictures": 25,
+"prints": {
+"Normal": 25
+},
+"en": "Starter Set ex Quaxly & Mimikyu ex",
+"total": 23,
+"tcgdex": "SVAW"
+},
+{
+"id": "sv1s",
+"year": "2023",
+"name": "Scarlet ex",
+"folder": "2023 Scarlet ex",
+"pictures": 78,
+"prints": {
+"Holo": 14,
+"Normal": 64
+},
+"total": 78,
+"tcgdex": "SV1S"
+},
+{
+"id": "svam",
+"year": "2023",
+"name": "Sprigatito & Lucario ex",
+"folder": "2023 Sprigatito & Lucario ex Starter Set ex Sprigatito & Lucario ex",
+"pictures": 25,
+"prints": {
+"Normal": 25
+},
+"en": "Starter Set ex Sprigatito & Lucario ex",
+"total": 23,
+"tcgdex": "SVAM"
+},
+{
+"id": "sv1v",
+"year": "2023",
+"name": "Violet ex",
+"folder": "2023 Violet ex",
+"pictures": 78,
+"prints": {
+"Holo": 14,
+"Normal": 64
+},
+"total": 78,
+"tcgdex": "SV1V"
+},
+{
+"id": "sv7s",
+"year": "2024",
+"name": "Bimbingan Rasi",
+"folder": "2024 Bimbingan Rasi Constellation Guidance",
+"pictures": 166,
+"prints": {
+"Normal": 166
+},
+"en": "Constellation Guidance",
+"total": 166,
+"tcgdex": "SV7s"
+},
+{
+"id": "sv4a",
+"year": "2024",
+"name": "Harta Berkilau ex",
+"folder": "2024 Harta Berkilau ex Shiny Treasure ex",
+"pictures": 314,
+"prints": {
+"Holo": 183,
+"Normal": 131
+},
+"en": "Shiny Treasure ex",
+"total": 190,
+"tcgdex": "SV4a"
+},
+{
+"id": "sv8s",
+"year": "2024",
+"name": "Kilat Rasi",
+"folder": "2024 Kilat Rasi Constellation Lightning",
+"pictures": 244,
+"prints": {
+"Normal": 244
+},
+"en": "Constellation Lightning",
+"total": 182,
+"tcgdex": "SV8s"
+},
+{
+"id": "svhk",
+"year": "2024",
+"name": "Koraidon ex Purba",
+"folder": "2024 Koraidon ex Purba Ancient Koraidon ex",
+"pictures": 24,
+"prints": {
+"Normal": 24
+},
+"en": "Ancient Koraidon ex",
+"total": 22,
+"tcgdex": "SVHK"
+},
+{
+"id": "svhm",
+"year": "2024",
+"name": "Miraidon ex Futur",
+"folder": "2024 Miraidon ex Futur Future Miraidon ex",
+"pictures": 24,
+"prints": {
+"Normal": 24
+},
+"en": "Future Miraidon ex",
+"total": 22,
+"tcgdex": "SVHM"
+},
+{
+"id": "sv5s",
+"year": "2024",
+"name": "Paradoks Andalan",
+"folder": "2024 Paradoks Andalan Paradox Mainstay",
+"pictures": 194,
+"prints": {
+"Normal": 194
+},
+"en": "Paradox Mainstay",
+"total": 142,
+"tcgdex": "SV5s"
+},
+{
+"id": "sv8a",
+"year": "2025",
+"name": "Festival Terastal ex",
+"folder": "2025 Festival Terastal ex Terastal Festival ex",
+"pictures": 237,
+"prints": {
+"Holo": 35,
+"Normal": 202
+},
+"en": "Terastal Festival ex",
+"total": 187,
+"tcgdex": "SV8a"
+},
+{
+"id": "sv9s",
+"year": "2025",
+"name": "Ikatan Takdir",
+"folder": "2025 Ikatan Takdir Bonds of Destiny",
+"pictures": 185,
+"prints": {
+"Normal": 185
+},
+"en": "Bonds of Destiny",
+"total": 139,
+"tcgdex": "SV9s"
+}
+]

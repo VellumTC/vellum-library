@@ -1,0 +1,1828 @@
+[
+{
+"id": "dp",
+"year": "2010",
+"name": "DP 다크라이덱",
+"folder": "2010 DP 다크라이덱",
+"pictures": 11,
+"prints": {
+"Normal": 11
+}
+},
+{
+"id": "dp-2",
+"year": "2010",
+"name": "DP 디아루가 덱",
+"folder": "2010 DP 디아루가 덱",
+"pictures": 12,
+"prints": {
+"Normal": 12
+}
+},
+{
+"id": "dp-2-2",
+"year": "2010",
+"name": "DP 랜덤 구축덱",
+"folder": "2010 DP 랜덤 구축덱",
+"pictures": 55,
+"prints": {
+"Normal": 55
+}
+},
+{
+"id": "dp-2-2-2",
+"year": "2010",
+"name": "DP 크레세리아덱",
+"folder": "2010 DP 크레세리아덱",
+"pictures": 12,
+"prints": {
+"Normal": 12
+}
+},
+{
+"id": "dp-2-2-2-2",
+"year": "2010",
+"name": "DP 펄기아 덱",
+"folder": "2010 DP 펄기아 덱",
+"pictures": 12,
+"prints": {
+"Normal": 12
+}
+},
+{
+"id": "dp-diamond-pearl-promo-cards",
+"year": "2010",
+"name": "DP 프로모 카드 Diamond & Pearl Promo Cards",
+"folder": "2010 DP 프로모 카드 Diamond & Pearl Promo Cards",
+"pictures": 22,
+"prints": {
+"Normal": 22
+}
+},
+{
+"id": "dp-7",
+"year": "2010",
+"name": "DP 확장팩 7개의 신비",
+"folder": "2010 DP 확장팩 7개의 신비",
+"pictures": 40,
+"prints": {
+"Holo": 8,
+"Normal": 30,
+"SR": 2
+}
+},
+{
+"id": "dp-2-2-2-2-2",
+"year": "2010",
+"name": "DP 확장팩 고대의 수호자",
+"folder": "2010 DP 확장팩 고대의 수호자",
+"pictures": 40,
+"prints": {
+"Holo": 7,
+"Normal": 31,
+"SR": 2
+}
+},
+{
+"id": "dp-2-2-2-2-2-2",
+"year": "2010",
+"name": "DP 확장팩 또 다른 세계",
+"folder": "2010 DP 확장팩 또 다른 세계",
+"pictures": 40,
+"prints": {
+"Holo": 8,
+"Normal": 30,
+"SR": 2
+}
+},
+{
+"id": "dp-2-2-2-2-2-2-2",
+"year": "2010",
+"name": "DP 확장팩 모험의 시작",
+"folder": "2010 DP 확장팩 모험의 시작",
+"pictures": 60,
+"prints": {
+"Holo": 14,
+"Normal": 43,
+"SR": 3
+}
+},
+{
+"id": "dp-2-2-2-2-2-2-2-2",
+"year": "2010",
+"name": "DP 확장팩 보이지 않는 힘",
+"folder": "2010 DP 확장팩 보이지 않는 힘",
+"pictures": 40,
+"prints": {
+"Holo": 8,
+"Normal": 30,
+"SR": 2
+}
+},
+{
+"id": "dp-2-2-2-2-2-2-2-2-2",
+"year": "2010",
+"name": "DP 확장팩 불꽃 튀는 대결",
+"folder": "2010 DP 확장팩 불꽃 튀는 대결",
+"pictures": 40,
+"prints": {
+"Holo": 8,
+"Normal": 30,
+"SR": 2
+}
+},
+{
+"id": "dp-2-2-2-2-2-2-2-2-2-2",
+"year": "2010",
+"name": "DP 확장팩 시공의 격돌",
+"folder": "2010 DP 확장팩 시공의 격돌",
+"pictures": 60,
+"prints": {
+"Holo": 14,
+"Normal": 43,
+"SR": 3
+}
+},
+{
+"id": "dp-2-2-2-2-2-2-2-2-2-2-2",
+"year": "2010",
+"name": "DP 확장팩 암흑의 초승달",
+"folder": "2010 DP 확장팩 암흑의 초승달",
+"pictures": 60,
+"prints": {
+"Holo": 14,
+"Normal": 43,
+"SR": 3
+}
+},
+{
+"id": "dp-2-2-2-2-2-2-2-2-2-2-2-2",
+"year": "2010",
+"name": "DP 확장팩 호수의 기적",
+"folder": "2010 DP 확장팩 호수의 기적",
+"pictures": 40,
+"prints": {
+"Holo": 7,
+"Normal": 30,
+"SR": 3
+}
+},
+{
+"id": "dp-2-2-2-2-2-2-2-2-2-2-2-2-2",
+"year": "2010",
+"name": "DP 확장팩 화려한 전설",
+"folder": "2010 DP 확장팩 화려한 전설",
+"pictures": 40,
+"prints": {
+"Holo": 8,
+"Normal": 30,
+"SR": 2
+}
+},
+{
+"id": "xy-xy-promo-cards",
+"year": "2016",
+"name": "XY 프로모 카드 XY Promo Cards",
+"folder": "2016 XY 프로모 카드 XY Promo Cards",
+"pictures": 3,
+"prints": {
+"Holo": 2,
+"Normal": 1
+}
+},
+{
+"id": "sun-moon-promo-cards",
+"year": "2017",
+"name": "썬&문 프로모 카드 Sun & Moon Promo Cards",
+"folder": "2017 썬&문 프로모 카드 Sun & Moon Promo Cards",
+"pictures": 55,
+"prints": {
+"Holo": 10,
+"Normal": 45
+}
+},
+{
+"id": "family-pokemon-card-game",
+"year": "2019",
+"name": "패밀리 포켓몬 카드 게임 Family Pokémon Card Game",
+"folder": "2019 패밀리 포켓몬 카드 게임 Family Pokémon Card Game",
+"pictures": 51,
+"prints": {
+"Normal": 51
+}
+},
+{
+"id": "vmax",
+"year": "2020",
+"name": "VMAX 스페셜 세트",
+"folder": "2020 VMAX 스페셜 세트",
+"pictures": 4,
+"prints": {
+"Normal": 4
+}
+},
+{
+"id": "s1a",
+"year": "2020",
+"name": "VMAX라이징",
+"folder": "2020 VMAX라이징 VMAX Rising",
+"pictures": 78,
+"prints": {
+"Holo": 17,
+"Normal": 53,
+"SR": 8
+},
+"en": "VMAX Rising",
+"total": 70,
+"tcgdex": "S1a"
+},
+{
+"id": "s3",
+"year": "2020",
+"name": "무한존",
+"folder": "2020 무한존 Infinity Zone",
+"pictures": 110,
+"prints": {
+"Holo": 22,
+"Normal": 78,
+"SR": 10
+},
+"en": "Infinity Zone",
+"total": 100,
+"tcgdex": "S3"
+},
+{
+"id": "s2",
+"year": "2020",
+"name": "반역크래시",
+"folder": "2020 반역크래시 Rebellion Crash",
+"pictures": 106,
+"prints": {
+"Holo": 22,
+"Normal": 74,
+"SR": 10
+},
+"en": "Rebellion Crash",
+"total": 96,
+"tcgdex": "S2"
+},
+{
+"id": "s4a",
+"year": "2020",
+"name": "샤이니스타 V",
+"folder": "2020 샤이니스타 V Shiny Star V",
+"pictures": 325,
+"prints": {
+"Holo": 27,
+"Normal": 162,
+"SR": 9,
+"Shiny": 127
+},
+"en": "Shiny Star V",
+"total": 190,
+"tcgdex": "S4a"
+},
+{
+"id": "s1w",
+"year": "2020",
+"name": "소드",
+"folder": "2020 소드 Sword",
+"pictures": 68,
+"prints": {
+"Holo": 15,
+"Normal": 45,
+"SR": 8
+},
+"en": "Sword",
+"total": 60,
+"tcgdex": "S1W"
+},
+{
+"id": "set",
+"year": "2020",
+"name": "소드&실드",
+"folder": "2020 소드&실드",
+"pictures": 24,
+"prints": {
+"Normal": 24
+}
+},
+{
+"id": "v",
+"year": "2020",
+"name": "소드&실드 스타터 세트 V 격투",
+"folder": "2020 소드&실드 스타터 세트 V 격투",
+"pictures": 24,
+"prints": {
+"Normal": 24
+}
+},
+{
+"id": "v-2",
+"year": "2020",
+"name": "소드&실드 스타터 세트 V 물",
+"folder": "2020 소드&실드 스타터 세트 V 물",
+"pictures": 22,
+"prints": {
+"Normal": 22
+}
+},
+{
+"id": "v-2-2",
+"year": "2020",
+"name": "소드&실드 스타터 세트 V 번개",
+"folder": "2020 소드&실드 스타터 세트 V 번개",
+"pictures": 24,
+"prints": {
+"Normal": 24
+}
+},
+{
+"id": "v-2-2-2",
+"year": "2020",
+"name": "소드&실드 스타터 세트 V 불꽃",
+"folder": "2020 소드&실드 스타터 세트 V 불꽃",
+"pictures": 23,
+"prints": {
+"Normal": 23
+}
+},
+{
+"id": "v-2-2-2-2",
+"year": "2020",
+"name": "소드&실드 스타터 세트 V 풀",
+"folder": "2020 소드&실드 스타터 세트 V 풀",
+"pictures": 23,
+"prints": {
+"Normal": 23
+}
+},
+{
+"id": "vmax-2",
+"year": "2020",
+"name": "소드&실드 스타터 세트 VMAX 리자몽",
+"folder": "2020 소드&실드 스타터 세트 VMAX 리자몽",
+"pictures": 21,
+"prints": {
+"Normal": 21
+}
+},
+{
+"id": "vmax-great-power",
+"year": "2020",
+"name": "소드&실드 스타터 세트 VMAX 오롱털 Great Power",
+"folder": "2020 소드&실드 스타터 세트 VMAX 오롱털 Great Power",
+"pictures": 20,
+"prints": {
+"Normal": 20
+}
+},
+{
+"id": "sword-shield-promo-cards",
+"year": "2020",
+"name": "소드&실드 프로모 카드 Sword & Shield Promo Cards",
+"folder": "2020 소드&실드 프로모 카드 Sword & Shield Promo Cards",
+"pictures": 185,
+"prints": {
+"Holo": 50,
+"Normal": 135
+}
+},
+{
+"id": "v-2-2-2-2-2",
+"year": "2020",
+"name": "소드&실드 확장팩 세트 V",
+"folder": "2020 소드&실드 확장팩 세트 V",
+"pictures": 31,
+"prints": {
+"Normal": 31
+}
+},
+{
+"id": "s1h",
+"year": "2020",
+"name": "실드",
+"folder": "2020 실드 Shield",
+"pictures": 68,
+"prints": {
+"Holo": 15,
+"Normal": 45,
+"SR": 8
+},
+"en": "Shield",
+"total": 60,
+"tcgdex": "S1H"
+},
+{
+"id": "s4",
+"year": "2020",
+"name": "앙천의 볼트태클",
+"folder": "2020 앙천의 볼트태클 Amazing Volt Tackle",
+"pictures": 111,
+"prints": {
+"Holo": 22,
+"Normal": 78,
+"SR": 11
+},
+"en": "Amazing Volt Tackle",
+"total": 100,
+"tcgdex": "S4"
+},
+{
+"id": "box",
+"year": "2020",
+"name": "자시안+자마젠타 BOX",
+"folder": "2020 자시안+자마젠타 BOX",
+"pictures": 7,
+"prints": {
+"Normal": 7
+}
+},
+{
+"id": "s3a",
+"year": "2020",
+"name": "전설의 고동",
+"folder": "2020 전설의 고동 Legendary Heartbeat",
+"pictures": 85,
+"prints": {
+"Holo": 27,
+"Normal": 49,
+"SR": 9
+},
+"en": "Legendary Heartbeat",
+"total": 76,
+"tcgdex": "S3a"
+},
+{
+"id": "s2a",
+"year": "2020",
+"name": "폭염워커",
+"folder": "2020 폭염워커 Explosive Walker",
+"pictures": 78,
+"prints": {
+"Holo": 17,
+"Normal": 53,
+"SR": 8
+},
+"en": "Explosive Walker",
+"total": 70,
+"tcgdex": "S2a"
+},
+{
+"id": "s8a",
+"year": "2021",
+"name": "25th ANNIVERSARY COLLECTION",
+"folder": "2021 25th ANNIVERSARY COLLECTION",
+"pictures": 23,
+"prints": {
+"Holo": 6,
+"Normal": 17
+},
+"en": "25th Anniversary Collection",
+"total": 28,
+"tcgdex": "S8a"
+},
+{
+"id": "25th-anniversary-golden-box",
+"year": "2021",
+"name": "25th ANNIVERSARY GOLDEN BOX",
+"folder": "2021 25th ANNIVERSARY GOLDEN BOX",
+"pictures": 15,
+"prints": {
+"Normal": 15
+}
+},
+{
+"id": "set-2",
+"year": "2021",
+"name": "거북왕",
+"folder": "2021 거북왕",
+"pictures": 20,
+"prints": {
+"Normal": 20
+}
+},
+{
+"id": "s7d",
+"year": "2021",
+"name": "마천퍼펙트",
+"folder": "2021 마천퍼펙트 Skyscraping Perfection",
+"pictures": 79,
+"prints": {
+"Holo": 17,
+"Normal": 50,
+"SR": 12
+},
+"en": "Skyscraping Perfection",
+"total": 67,
+"tcgdex": "S7D"
+},
+{
+"id": "s6h",
+"year": "2021",
+"name": "백은의 랜스",
+"folder": "2021 백은의 랜스 Silver Lance",
+"pictures": 83,
+"prints": {
+"Holo": 17,
+"Normal": 53,
+"SR": 13
+},
+"en": "Silver Lance",
+"total": 70,
+"tcgdex": "S6H"
+},
+{
+"id": "set-2-2",
+"year": "2021",
+"name": "백은의 랜스&칠흑의 가이스트",
+"folder": "2021 백은의 랜스&칠흑의 가이스트",
+"pictures": 6,
+"prints": {
+"Normal": 6
+}
+},
+{
+"id": "s5a",
+"year": "2021",
+"name": "쌍벽의 파이터",
+"folder": "2021 쌍벽의 파이터 Matchless Fighters",
+"pictures": 70,
+"prints": {
+"Holo": 17,
+"Normal": 53
+},
+"en": "Matchless Fighters",
+"total": 70,
+"tcgdex": "S5a"
+},
+{
+"id": "s5r",
+"year": "2021",
+"name": "연격마스터",
+"folder": "2021 연격마스터 Rapid Strike Master",
+"pictures": 81,
+"prints": {
+"Holo": 17,
+"Normal": 53,
+"SR": 11
+},
+"en": "Rapid Strike Master",
+"total": 70,
+"tcgdex": "S5R"
+},
+{
+"id": "s6a",
+"year": "2021",
+"name": "이브이 히어로즈",
+"folder": "2021 이브이 히어로즈 Eevee Heroes",
+"pictures": 91,
+"prints": {
+"Holo": 20,
+"Normal": 53,
+"SR": 18
+},
+"en": "Eevee Heroes",
+"total": 69,
+"tcgdex": "S6a"
+},
+{
+"id": "set-2-2-2",
+"year": "2021",
+"name": "이상해꽃",
+"folder": "2021 이상해꽃",
+"pictures": 21,
+"prints": {
+"Normal": 21
+}
+},
+{
+"id": "vmax-2-2",
+"year": "2021",
+"name": "인텔리레온 VMAX",
+"folder": "2021 인텔리레온 VMAX",
+"pictures": 22,
+"prints": {
+"Normal": 22
+}
+},
+{
+"id": "s5i",
+"year": "2021",
+"name": "일격마스터",
+"folder": "2021 일격마스터 Single Strike Master",
+"pictures": 81,
+"prints": {
+"Holo": 17,
+"Normal": 53,
+"SR": 11
+},
+"en": "Single Strike Master",
+"total": 70,
+"tcgdex": "S5I"
+},
+{
+"id": "v-union-v-union-special-card-sets",
+"year": "2021",
+"name": "자시안 V-UNION V-UNION Special Card Sets",
+"folder": "2021 자시안 V-UNION V-UNION Special Card Sets",
+"pictures": 4,
+"prints": {
+"Normal": 4
+}
+},
+{
+"id": "vs-zamazenta-vs-eternatus",
+"year": "2021",
+"name": "자시안·자마젠타 VS 무한다이노 Zamazenta vs Eternatus",
+"folder": "2021 자시안·자마젠타 VS 무한다이노 Zamazenta vs Eternatus",
+"pictures": 30,
+"prints": {
+"Normal": 28,
+"SR": 2
+}
+},
+{
+"id": "s7r",
+"year": "2021",
+"name": "창공스트림",
+"folder": "2021 창공스트림 Blue Sky Stream",
+"pictures": 79,
+"prints": {
+"Holo": 17,
+"Normal": 50,
+"SR": 12
+},
+"en": "Blue Sky Stream",
+"total": 67,
+"tcgdex": "S7R"
+},
+{
+"id": "s6k",
+"year": "2021",
+"name": "칠흑의 가이스트",
+"folder": "2021 칠흑의 가이스트 Jet-Black Spirit",
+"pictures": 83,
+"prints": {
+"Holo": 17,
+"Normal": 53,
+"SR": 13
+},
+"en": "Jet-Black Spirit",
+"total": 70,
+"tcgdex": "S6K"
+},
+{
+"id": "pokemon-card-family-set",
+"year": "2021",
+"name": "패밀리 포켓몬 카드 게임 Pokémon Card Family Set",
+"folder": "2021 패밀리 포켓몬 카드 게임 Pokémon Card Family Set",
+"pictures": 52,
+"prints": {
+"Normal": 52
+}
+},
+{
+"id": "vmax-2-2-2",
+"year": "2021",
+"name": "팬텀 VMAX",
+"folder": "2021 팬텀 VMAX",
+"pictures": 19,
+"prints": {
+"Normal": 19
+}
+},
+{
+"id": "s8",
+"year": "2021",
+"name": "퓨전아츠",
+"folder": "2021 퓨전아츠 Fusion Arts",
+"pictures": 105,
+"prints": {
+"Holo": 19,
+"Normal": 77,
+"SR": 9
+},
+"en": "Fusion Arts",
+"total": 100,
+"tcgdex": "S8"
+},
+{
+"id": "s10b",
+"year": "2022",
+"name": "Pokémon GO",
+"folder": "2022 Pokémon GO",
+"pictures": 92,
+"prints": {
+"Holo": 28,
+"Normal": 42,
+"SR": 22
+},
+"total": 71,
+"tcgdex": "S10b"
+},
+{
+"id": "s8b",
+"year": "2022",
+"name": "VMAX 클라이맥스",
+"folder": "2022 VMAX 클라이맥스 VMAX Climax",
+"pictures": 262,
+"prints": {
+"Holo": 39,
+"IR": 27,
+"Normal": 136,
+"SIR": 37,
+"SR": 23
+},
+"en": "VMAX Climax",
+"total": 184,
+"tcgdex": "S8b"
+},
+{
+"id": "vstar-vstar-special-set",
+"year": "2022",
+"name": "VSTAR 스페셜 세트 VSTAR Special Set",
+"folder": "2022 VSTAR 스페셜 세트 VSTAR Special Set",
+"pictures": 6,
+"prints": {
+"Normal": 6
+}
+},
+{
+"id": "starter-set-vstar-darkrai",
+"year": "2022",
+"name": "다크라이 Starter Set VSTAR Darkrai",
+"folder": "2022 다크라이 Starter Set VSTAR Darkrai",
+"pictures": 20,
+"prints": {
+"Normal": 20
+}
+},
+{
+"id": "s10a",
+"year": "2022",
+"name": "다크판타스마",
+"folder": "2022 다크판타스마 Dark Phantasma",
+"pictures": 139,
+"prints": {
+"Holo": 21,
+"IR": 6,
+"Normal": 46,
+"Reverse Holo": 46,
+"SIR": 2,
+"SR": 18
+},
+"en": "Dark Phantasma",
+"total": 71,
+"tcgdex": "S10a"
+},
+{
+"id": "s11",
+"year": "2022",
+"name": "로스트어비스",
+"folder": "2022 로스트어비스 Lost Abyss",
+"pictures": 123,
+"prints": {
+"Holo": 22,
+"Normal": 75,
+"SR": 26
+},
+"en": "Lost Abyss",
+"total": 100,
+"tcgdex": "S11"
+},
+{
+"id": "starter-set-vstar-lucario",
+"year": "2022",
+"name": "루카리오 Starter Set VSTAR Lucario",
+"folder": "2022 루카리오 Starter Set VSTAR Lucario",
+"pictures": 21,
+"prints": {
+"Normal": 21
+}
+},
+{
+"id": "vstar-vs-vmax",
+"year": "2022",
+"name": "리자몽 VSTAR VS 레쿠쟈 VMAX",
+"folder": "2022 리자몽 VSTAR VS 레쿠쟈 VMAX",
+"pictures": 30,
+"prints": {
+"Normal": 30
+}
+},
+{
+"id": "s9a",
+"year": "2022",
+"name": "배틀리전",
+"folder": "2022 배틀리전 Battle Region",
+"pictures": 132,
+"prints": {
+"Holo": 20,
+"IR": 6,
+"Normal": 45,
+"Reverse Holo": 45,
+"SR": 16
+},
+"en": "Battle Region",
+"total": 67,
+"tcgdex": "S9a"
+},
+{
+"id": "s11a",
+"year": "2022",
+"name": "백열의 아르카나",
+"folder": "2022 백열의 아르카나 Incandescent Arcana",
+"pictures": 133,
+"prints": {
+"Holo": 21,
+"IR": 6,
+"Normal": 44,
+"Reverse Holo": 44,
+"SIR": 2,
+"SR": 16
+},
+"en": "Incandescent Arcana",
+"total": 68,
+"tcgdex": "S11a"
+},
+{
+"id": "s9",
+"year": "2022",
+"name": "스타버스",
+"folder": "2022 스타버스 Star Birth",
+"pictures": 125,
+"prints": {
+"Holo": 22,
+"Normal": 76,
+"SR": 27
+},
+"en": "Star Birth",
+"total": 100,
+"tcgdex": "S9"
+},
+{
+"id": "100-starter-deck-100",
+"year": "2022",
+"name": "스타트 덱 100 Starter Deck 100",
+"folder": "2022 스타트 덱 100 Starter Deck 100",
+"pictures": 518,
+"prints": {
+"Normal": 401,
+"Reverse Holo": 117
+}
+},
+{
+"id": "100-v-v-starter-deck-100-special-edition",
+"year": "2022",
+"name": "스타트 덱 100 피카츄 V & 이브이 V Starter Deck 100 Special Edition",
+"folder": "2022 스타트 덱 100 피카츄 V & 이브이 V Starter Deck 100 Special Edition",
+"pictures": 23,
+"prints": {
+"Normal": 23
+}
+},
+{
+"id": "s10p",
+"year": "2022",
+"name": "스페이스 저글러",
+"folder": "2022 스페이스 저글러 Space Juggler",
+"pictures": 85,
+"prints": {
+"Holo": 16,
+"Normal": 50,
+"SR": 19
+},
+"en": "Space Juggler",
+"total": 67,
+"tcgdex": "S10P"
+},
+{
+"id": "vstar-vmax-high-class-deck-zeraora",
+"year": "2022",
+"name": "제라오라 VSTAR & VMAX High-Class Deck Zeraora",
+"folder": "2022 제라오라 VSTAR & VMAX High-Class Deck Zeraora",
+"pictures": 19,
+"prints": {
+"Normal": 19
+}
+},
+{
+"id": "s10d",
+"year": "2022",
+"name": "타임게이저",
+"folder": "2022 타임게이저 Time Gazer",
+"pictures": 86,
+"prints": {
+"Holo": 17,
+"Normal": 48,
+"SR": 21
+},
+"en": "Time Gazer",
+"total": 67,
+"tcgdex": "S10D"
+},
+{
+"id": "vstar-vmax-high-class-deck-deoxys",
+"year": "2022",
+"name": "테오키스 VSTAR & VMAX High-Class Deck Deoxys",
+"folder": "2022 테오키스 VSTAR & VMAX High-Class Deck Deoxys",
+"pictures": 19,
+"prints": {
+"Normal": 19
+}
+},
+{
+"id": "s12",
+"year": "2022",
+"name": "패러다임트리거",
+"folder": "2022 패러다임트리거 Paradigm Trigger",
+"pictures": 120,
+"prints": {
+"Holo": 21,
+"Normal": 73,
+"SR": 26
+},
+"en": "Paradigm Trigger",
+"total": 98,
+"tcgdex": "S12"
+},
+{
+"id": "s12a",
+"year": "2023",
+"name": "VSTAR 유니버스",
+"folder": "2023 VSTAR 유니버스 VSTAR Universe",
+"pictures": 338,
+"prints": {
+"Holo": 78,
+"IR": 34,
+"Normal": 87,
+"Reverse Holo": 87,
+"SIR": 34,
+"SR": 18
+},
+"en": "VSTAR Universe",
+"total": 172,
+"tcgdex": "S12a"
+},
+{
+"id": "ex-ex-special-set",
+"year": "2023",
+"name": "ex 스페셜 세트 ex Special Set",
+"folder": "2023 ex 스페셜 세트 ex Special Set",
+"pictures": 7,
+"prints": {
+"Normal": 7
+}
+},
+{
+"id": "sv4k",
+"year": "2023",
+"name": "고대의 포효",
+"folder": "2023 고대의 포효 Ancient Roar",
+"pictures": 91,
+"prints": {
+"Holo": 14,
+"IR": 11,
+"Normal": 49,
+"SIR": 5,
+"SR": 12
+},
+"en": "Ancient Roar",
+"total": 66,
+"tcgdex": "SV4K"
+},
+{
+"id": "ex-starter-set-ex-quaxly-mimikyu-ex",
+"year": "2023",
+"name": "꾸왁스&따라큐 ex Starter Set ex Quaxly & Mimikyu ex",
+"folder": "2023 꾸왁스&따라큐 ex Starter Set ex Quaxly & Mimikyu ex",
+"pictures": 25,
+"prints": {
+"Normal": 22,
+"Reverse Holo": 3
+}
+},
+{
+"id": "ex-starter-set-ex-sprigatito-lucario-ex",
+"year": "2023",
+"name": "나오하&루카리오 ex Starter Set ex Sprigatito & Lucario ex",
+"folder": "2023 나오하&루카리오 ex Starter Set ex Sprigatito & Lucario ex",
+"pictures": 26,
+"prints": {
+"Normal": 23,
+"Reverse Holo": 3
+}
+},
+{
+"id": "ex-starter-set-ex-fuecoco-ampharos-ex",
+"year": "2023",
+"name": "뜨아거&전룡 ex Starter Set ex Fuecoco & Ampharos ex",
+"folder": "2023 뜨아거&전룡 ex Starter Set ex Fuecoco & Ampharos ex",
+"pictures": 24,
+"prints": {
+"Normal": 21,
+"Reverse Holo": 3
+}
+},
+{
+"id": "ex-skeledirge-ex",
+"year": "2023",
+"name": "라우드본 ex Skeledirge ex",
+"folder": "2023 라우드본 ex Skeledirge ex",
+"pictures": 22,
+"prints": {
+"Normal": 20,
+"Reverse Holo": 2
+}
+},
+{
+"id": "sv3a",
+"year": "2023",
+"name": "레이징서프",
+"folder": "2023 레이징서프 Raging Surf",
+"pictures": 90,
+"prints": {
+"Holo": 14,
+"IR": 11,
+"Normal": 47,
+"SIR": 5,
+"SR": 13
+},
+"en": "Raging Surf",
+"total": 62,
+"tcgdex": "SV3a"
+},
+{
+"id": "ex-mewtwo-ex",
+"year": "2023",
+"name": "뮤츠 ex Mewtwo ex",
+"folder": "2023 뮤츠 ex Mewtwo ex",
+"pictures": 21,
+"prints": {
+"Normal": 19,
+"Reverse Holo": 2
+}
+},
+{
+"id": "sv4m",
+"year": "2023",
+"name": "미래의 일섬",
+"folder": "2023 미래의 일섬 Future Flash",
+"pictures": 92,
+"prints": {
+"Holo": 14,
+"IR": 12,
+"Normal": 50,
+"SIR": 5,
+"SR": 11
+},
+"en": "Future Flash",
+"total": 66,
+"tcgdex": "SV4M"
+},
+{
+"id": "sv1v",
+"year": "2023",
+"name": "바이올렛 ex",
+"folder": "2023 바이올렛 ex Violet ex",
+"pictures": 105,
+"prints": {
+"Holo": 12,
+"IR": 11,
+"Normal": 64,
+"SIR": 5,
+"SR": 13
+},
+"en": "Violet ex",
+"total": 78,
+"tcgdex": "SV1V"
+},
+{
+"id": "sv2p",
+"year": "2023",
+"name": "스노해저드",
+"folder": "2023 스노해저드 Snow Hazard",
+"pictures": 99,
+"prints": {
+"Holo": 14,
+"IR": 12,
+"Normal": 57,
+"SIR": 5,
+"SR": 11
+},
+"en": "Snow Hazard",
+"total": 71,
+"tcgdex": "SV2P"
+},
+{
+"id": "sv1s",
+"year": "2023",
+"name": "스칼렛 ex",
+"folder": "2023 스칼렛 ex Scarlet ex",
+"pictures": 107,
+"prints": {
+"Holo": 14,
+"IR": 12,
+"Normal": 63,
+"SIR": 5,
+"SR": 13
+},
+"en": "Scarlet ex",
+"total": 78,
+"tcgdex": "SV1S"
+},
+{
+"id": "ex-ex-starter-deck",
+"year": "2023",
+"name": "스칼렛&바이올렛 ex 스타트 덱 ex Starter Deck",
+"folder": "2023 스칼렛&바이올렛 ex 스타트 덱 ex Starter Deck",
+"pictures": 138,
+"prints": {
+"Normal": 138
+}
+},
+{
+"id": "scarlet-violet-promo-cards",
+"year": "2023",
+"name": "스칼렛&바이올렛 프로모 카드 Scarlet & Violet Promo Cards",
+"folder": "2023 스칼렛&바이올렛 프로모 카드 Scarlet & Violet Promo Cards",
+"pictures": 173,
+"prints": {
+"Holo": 24,
+"Normal": 149
+}
+},
+{
+"id": "set-2-2-2-2",
+"year": "2023",
+"name": "이상해꽃·리자몽·거북왕",
+"folder": "2023 이상해꽃·리자몽·거북왕",
+"pictures": 50,
+"prints": {
+"Normal": 47,
+"SR": 3
+}
+},
+{
+"id": "sv2d",
+"year": "2023",
+"name": "클레이버스트",
+"folder": "2023 클레이버스트 Clay Burst",
+"pictures": 99,
+"prints": {
+"Holo": 14,
+"IR": 12,
+"Normal": 57,
+"SIR": 5,
+"SR": 11
+},
+"en": "Clay Burst",
+"total": 71,
+"tcgdex": "SV2D"
+},
+{
+"id": "sv1a",
+"year": "2023",
+"name": "트리플렛비트",
+"folder": "2023 트리플렛비트 Triplet Beat",
+"pictures": 102,
+"prints": {
+"Holo": 14,
+"IR": 12,
+"Normal": 58,
+"SIR": 5,
+"SR": 13
+},
+"en": "Triplet Beat",
+"total": 73,
+"tcgdex": "SV1a"
+},
+{
+"id": "sv2a",
+"year": "2023",
+"name": "포켓몬 카드 151",
+"folder": "2023 포켓몬 카드 151 Pokémon Card 151",
+"pictures": 347,
+"prints": {
+"Holo": 34,
+"IR": 18,
+"Normal": 123,
+"Reverse Holo": 145,
+"SIR": 8,
+"SR": 19
+},
+"en": "Pokémon Card 151",
+"total": 165,
+"tcgdex": "SV2a"
+},
+{
+"id": "ex-pikachu-special-set",
+"year": "2023",
+"name": "포켓몬 카드 게임 스칼렛&바이올렛 스타터 세트 ex 피카츄 스페셜 세트 Pikachu Special Set",
+"folder": "2023 포켓몬 카드 게임 스칼렛&바이올렛 스타터 세트 ex 피카츄 스페셜 세트 Pikachu Special Set",
+"pictures": 24,
+"prints": {
+"Normal": 21,
+"Reverse Holo": 3
+}
+},
+{
+"id": "ex-elite-trainer-box-ex",
+"year": "2023",
+"name": "포켓몬 카드 게임 스칼렛&바이올렛 프리미엄 트레이너 박스 ex Elite Trainer Box ex",
+"folder": "2023 포켓몬 카드 게임 스칼렛&바이올렛 프리미엄 트레이너 박스 ex Elite Trainer Box ex",
+"pictures": 28,
+"prints": {
+"Normal": 28
+}
+},
+{
+"id": "sv3",
+"year": "2023",
+"name": "흑염의 지배자",
+"folder": "2023 흑염의 지배자 Ruler of the Black Flame",
+"pictures": 174,
+"prints": {
+"Holo": 17,
+"IR": 11,
+"Normal": 125,
+"SIR": 6,
+"SR": 15
+},
+"en": "Ruler of the Black Flame",
+"total": 108,
+"tcgdex": "SV3"
+},
+{
+"id": "ex-ver-2",
+"year": "2024",
+"name": "ex 스페셜 세트 ver.2",
+"folder": "2024 ex 스페셜 세트 ver.2",
+"pictures": 9,
+"prints": {
+"Normal": 9
+}
+},
+{
+"id": "ex-ancient-koraidon-ex",
+"year": "2024",
+"name": "고대의 코라이돈 ex Ancient Koraidon ex",
+"folder": "2024 고대의 코라이돈 ex Ancient Koraidon ex",
+"pictures": 51,
+"prints": {
+"Normal": 51
+}
+},
+{
+"id": "night-wanderer",
+"year": "2024",
+"name": "나이트원더러 Night Wanderer",
+"folder": "2024 나이트원더러 Night Wanderer",
+"pictures": 93,
+"prints": {
+"Holo": 16,
+"IR": 12,
+"Normal": 47,
+"SIR": 5,
+"SR": 13
+}
+},
+{
+"id": "paradise-dragona",
+"year": "2024",
+"name": "낙원드래고나 Paradise Dragona",
+"folder": "2024 낙원드래고나 Paradise Dragona",
+"pictures": 91,
+"prints": {
+"Holo": 16,
+"IR": 11,
+"Normal": 46,
+"SIR": 5,
+"SR": 13
+}
+},
+{
+"id": "ex-starter-set-tera-type-stellar-sylveon-ex",
+"year": "2024",
+"name": "님피아 ex Starter Set Tera Type Stellar Sylveon ex",
+"folder": "2024 님피아 ex Starter Set Tera Type Stellar Sylveon ex",
+"pictures": 22,
+"prints": {
+"Normal": 22
+}
+},
+{
+"id": "ex-future-miraidon-ex",
+"year": "2024",
+"name": "미래의 미라이돈 ex Future Miraidon ex",
+"folder": "2024 미래의 미라이돈 ex Future Miraidon ex",
+"pictures": 52,
+"prints": {
+"Normal": 52
+}
+},
+{
+"id": "set-2-2-2-2-2",
+"year": "2024",
+"name": "배틀 아카데미",
+"folder": "2024 배틀 아카데미",
+"pictures": 66,
+"prints": {
+"Normal": 66
+}
+},
+{
+"id": "sv6",
+"year": "2024",
+"name": "변환의 가면",
+"folder": "2024 변환의 가면 Mask of Change",
+"pictures": 132,
+"prints": {
+"Holo": 20,
+"IR": 12,
+"Normal": 80,
+"SIR": 6,
+"SR": 14
+},
+"en": "Mask of Change",
+"total": 101,
+"tcgdex": "SV6"
+},
+{
+"id": "sv5m",
+"year": "2024",
+"name": "사이버저지",
+"folder": "2024 사이버저지 Cyber Judge",
+"pictures": 97,
+"prints": {
+"Holo": 16,
+"IR": 12,
+"Normal": 52,
+"SIR": 5,
+"SR": 12
+},
+"en": "Cyber Judge",
+"total": 71,
+"tcgdex": "SV5M"
+},
+{
+"id": "sv4a",
+"year": "2024",
+"name": "샤이니트레저 ex",
+"folder": "2024 샤이니트레저 ex Shiny Treasure ex",
+"pictures": 463,
+"prints": {
+"Holo": 23,
+"IR": 4,
+"Normal": 160,
+"Reverse Holo": 119,
+"SIR": 7,
+"SR": 11,
+"Shiny": 139
+},
+"en": "Shiny Treasure ex",
+"total": 190,
+"tcgdex": "SV4a"
+},
+{
+"id": "generations",
+"year": "2024",
+"name": "스칼렛&바이올렛 랜덤 스타트 덱 Generations",
+"folder": "2024 스칼렛&바이올렛 랜덤 스타트 덱 Generations",
+"pictures": 172,
+"prints": {
+"Normal": 172
+}
+},
+{
+"id": "deck-build-box-stellar-miracle",
+"year": "2024",
+"name": "스텔라미라클 Deck Build Box Stellar Miracle",
+"folder": "2024 스텔라미라클 Deck Build Box Stellar Miracle",
+"pictures": 41,
+"prints": {
+"Normal": 41
+}
+},
+{
+"id": "stellar-miracle",
+"year": "2024",
+"name": "스텔라미라클 Stellar Miracle",
+"folder": "2024 스텔라미라클 Stellar Miracle",
+"pictures": 130,
+"prints": {
+"Holo": 18,
+"IR": 11,
+"Normal": 81,
+"SIR": 6,
+"SR": 14
+}
+},
+{
+"id": "sv5k",
+"year": "2024",
+"name": "와일드포스",
+"folder": "2024 와일드포스 Wild Force",
+"pictures": 98,
+"prints": {
+"Holo": 16,
+"IR": 12,
+"Normal": 53,
+"SIR": 5,
+"SR": 12
+},
+"en": "Wild Force",
+"total": 71,
+"tcgdex": "SV5K"
+},
+{
+"id": "super-electric-breaker",
+"year": "2024",
+"name": "초전브레이커 Super Electric Breaker",
+"folder": "2024 초전브레이커 Super Electric Breaker",
+"pictures": 138,
+"prints": {
+"Holo": 20,
+"IR": 12,
+"Normal": 86,
+"SIR": 6,
+"SR": 14
+}
+},
+{
+"id": "sv5a",
+"year": "2024",
+"name": "크림슨헤이즈",
+"folder": "2024 크림슨헤이즈 Crimson Haze",
+"pictures": 96,
+"prints": {
+"Holo": 16,
+"IR": 12,
+"Normal": 50,
+"SIR": 5,
+"SR": 13
+},
+"en": "Crimson Haze",
+"total": 66,
+"tcgdex": "SV5a"
+},
+{
+"id": "ex",
+"year": "2024",
+"name": "테라스탈 리자몽 ex",
+"folder": "2024 테라스탈 리자몽 ex",
+"pictures": 21,
+"prints": {
+"Normal": 21
+}
+},
+{
+"id": "ex-terastal-festival-ex",
+"year": "2024",
+"name": "테라스탈 페스타 ex Terastal Festival ex",
+"folder": "2024 테라스탈 페스타 ex Terastal Festival ex",
+"pictures": 372,
+"prints": {
+"Holo": 41,
+"Normal": 141,
+"Reverse Holo": 141,
+"SIR": 32,
+"SR": 17
+}
+},
+{
+"id": "ex-starter-set-tera-type-stellar-ceruledge-ex",
+"year": "2024",
+"name": "파라블레이즈 ex Starter Set Tera Type Stellar Ceruledge ex",
+"folder": "2024 파라블레이즈 ex Starter Set Tera Type Stellar Ceruledge ex",
+"pictures": 22,
+"prints": {
+"Normal": 22
+}
+},
+{
+"id": "ex-2",
+"year": "2024",
+"name": "파오젠 ex",
+"folder": "2024 파오젠 ex",
+"pictures": 19,
+"prints": {
+"Normal": 19
+}
+},
+{
+"id": "mega-ex-mega-dream-ex",
+"year": "2025",
+"name": "MEGA 드림 ex Mega Dream ex",
+"folder": "2025 MEGA 드림 ex Mega Dream ex",
+"pictures": 243,
+"prints": {
+"Holo": 26,
+"IR": 18,
+"Normal": 162,
+"SIR": 17,
+"SR": 20
+}
+},
+{
+"id": "mega-mega-promo-cards",
+"year": "2025",
+"name": "MEGA 프로모 카드 Mega Promo Cards",
+"folder": "2025 MEGA 프로모 카드 Mega Promo Cards",
+"pictures": 77,
+"prints": {
+"Holo": 16,
+"Normal": 61
+}
+},
+{
+"id": "mega-mega",
+"year": "2025",
+"name": "MEGA 프리미엄 트레이너 박스 MEGA",
+"folder": "2025 MEGA 프리미엄 트레이너 박스 MEGA",
+"pictures": 40,
+"prints": {
+"Normal": 40
+}
+},
+{
+"id": "glory-of-team-rocket",
+"year": "2025",
+"name": "로켓단의 영광 Glory of Team Rocket",
+"folder": "2025 로켓단의 영광 Glory of Team Rocket",
+"pictures": 129,
+"prints": {
+"Holo": 18,
+"IR": 12,
+"Normal": 77,
+"SIR": 6,
+"SR": 16
+}
+},
+{
+"id": "ex-2-2",
+"year": "2025",
+"name": "마리의 모르페코&오롱털 ex",
+"folder": "2025 마리의 모르페코&오롱털 ex",
+"pictures": 18,
+"prints": {
+"Normal": 18
+}
+},
+{
+"id": "ex-2-2-2",
+"year": "2025",
+"name": "메가디안시 ex",
+"folder": "2025 메가디안시 ex",
+"pictures": 22,
+"prints": {
+"Normal": 21,
+"SR": 1
+}
+},
+{
+"id": "mega-brave",
+"year": "2025",
+"name": "메가브레이브 Mega Brave",
+"folder": "2025 메가브레이브 Mega Brave",
+"pictures": 89,
+"prints": {
+"Holo": 9,
+"IR": 12,
+"Normal": 51,
+"SIR": 5,
+"SR": 12
+}
+},
+{
+"id": "mega-symphonia",
+"year": "2025",
+"name": "메가심포니아 Mega Symphonia",
+"folder": "2025 메가심포니아 Mega Symphonia",
+"pictures": 86,
+"prints": {
+"Holo": 10,
+"IR": 10,
+"Normal": 50,
+"SIR": 5,
+"SR": 11
+}
+},
+{
+"id": "ex-2-2-2-2",
+"year": "2025",
+"name": "메가팬텀 ex",
+"folder": "2025 메가팬텀 ex",
+"pictures": 22,
+"prints": {
+"Normal": 21,
+"SR": 1
+}
+},
+{
+"id": "set-2-2-2-2-2-2",
+"year": "2025",
+"name": "배틀파트너즈",
+"folder": "2025 배틀파트너즈",
+"pictures": 42,
+"prints": {
+"Normal": 42
+}
+},
+{
+"id": "battle-partners",
+"year": "2025",
+"name": "배틀파트너즈 Battle Partners",
+"folder": "2025 배틀파트너즈 Battle Partners",
+"pictures": 127,
+"prints": {
+"Holo": 18,
+"IR": 11,
+"Normal": 78,
+"SIR": 6,
+"SR": 14
+}
+},
+{
+"id": "black-bolt",
+"year": "2025",
+"name": "블랙볼트 Black Bolt",
+"folder": "2025 블랙볼트 Black Bolt",
+"pictures": 166,
+"prints": {
+"Holo": 16,
+"IR": 68,
+"Normal": 66,
+"SIR": 7,
+"SR": 9
+}
+},
+{
+"id": "ex-2-2-2-2-2",
+"year": "2025",
+"name": "성호의 메탕&메타그로스 ex",
+"folder": "2025 성호의 메탕&메타그로스 ex",
+"pictures": 19,
+"prints": {
+"Normal": 18,
+"SR": 1
+}
+},
+{
+"id": "heat-wave-arena",
+"year": "2025",
+"name": "열풍의 아레나 Heat Wave Arena",
+"folder": "2025 열풍의 아레나 Heat Wave Arena",
+"pictures": 87,
+"prints": {
+"Holo": 13,
+"IR": 12,
+"Normal": 48,
+"SIR": 4,
+"SR": 10
+}
+},
+{
+"id": "x-inferno-x",
+"year": "2025",
+"name": "인페르노X Inferno X",
+"folder": "2025 인페르노X Inferno X",
+"pictures": 113,
+"prints": {
+"Holo": 15,
+"IR": 12,
+"Normal": 64,
+"SIR": 5,
+"SR": 17
+}
+},
+{
+"id": "white-flare",
+"year": "2025",
+"name": "화이트플레어 White Flare",
+"folder": "2025 화이트플레어 White Flare",
+"pictures": 171,
+"prints": {
+"Holo": 15,
+"IR": 72,
+"Normal": 70,
+"SIR": 6,
+"SR": 8
+}
+},
+{
+"id": "30th-celebration",
+"year": "2026",
+"name": "30th CELEBRATION",
+"folder": "2026 30th CELEBRATION",
+"pictures": 127,
+"prints": {
+"Holo": 9,
+"IR": 19,
+"Normal": 91,
+"SIR": 7,
+"SR": 1
+}
+},
+{
+"id": "ex-2-2-2-2-2-2",
+"year": "2026",
+"name": "나오하&마스카나 ex",
+"folder": "2026 나오하&마스카나 ex",
+"pictures": 18,
+"prints": {
+"Normal": 17,
+"SR": 1
+}
+},
+{
+"id": "munikis-zero",
+"year": "2026",
+"name": "니힐제로 Munikis Zero",
+"folder": "2026 니힐제로 Munikis Zero",
+"pictures": 112,
+"prints": {
+"Holo": 14,
+"IR": 12,
+"Normal": 62,
+"SIR": 6,
+"SR": 18
+}
+},
+{
+"id": "ninja-spinner",
+"year": "2026",
+"name": "닌자스피너 Ninja Spinner",
+"folder": "2026 닌자스피너 Ninja Spinner",
+"pictures": 118,
+"prints": {
+"Holo": 16,
+"IR": 12,
+"Normal": 65,
+"SIR": 6,
+"SR": 19
+}
+},
+{
+"id": "100-start-deck-100-battle-collection",
+"year": "2026",
+"name": "스타트 덱 100 배틀컬렉션 Start Deck 100 Battle Collection",
+"folder": "2026 스타트 덱 100 배틀컬렉션 Start Deck 100 Battle Collection",
+"pictures": 745,
+"prints": {
+"Normal": 721,
+"SR": 24
+}
+},
+{
+"id": "storm-emeralda",
+"year": "2026",
+"name": "스톰에메랄다 Storm Emeralda",
+"folder": "2026 스톰에메랄다 Storm Emeralda",
+"pictures": 99,
+"prints": {
+"Holo": 14,
+"IR": 11,
+"Normal": 52,
+"SIR": 5,
+"SR": 17
+}
+},
+{
+"id": "abyss-eye",
+"year": "2026",
+"name": "어비스아이 Abyss Eye",
+"folder": "2026 어비스아이 Abyss Eye",
+"pictures": 114,
+"prints": {
+"Holo": 14,
+"IR": 12,
+"Normal": 64,
+"SIR": 6,
+"SR": 18
+}
+},
+{
+"id": "ex-2-2-2-2-2-2-2",
+"year": "2026",
+"name": "이브이 ex",
+"folder": "2026 이브이 ex",
+"pictures": 19,
+"prints": {
+"Normal": 18,
+"SR": 1
+}
+},
+{
+"id": "ex-2-2-2-2-2-2-2-2",
+"year": "2026",
+"name": "조로아&조로아크 ex",
+"folder": "2026 조로아&조로아크 ex",
+"pictures": 20,
+"prints": {
+"Normal": 19,
+"SR": 1
+}
+}
+]

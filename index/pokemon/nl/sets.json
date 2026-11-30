@@ -1,0 +1,60 @@
+[
+{
+"id": "base1",
+"year": "1999",
+"name": "Basis Set",
+"folder": "1999 Basis Set Base Set",
+"pictures": 204,
+"prints": {
+"1st Edition Holo": 16,
+"1st Edition": 86,
+"Unlimited Holo": 16,
+"Unlimited": 86
+},
+"en": "Base Set",
+"total": 102,
+"tcgdex": "base1"
+},
+{
+"id": "base3",
+"year": "1999",
+"name": "Fossiel",
+"folder": "1999 Fossiel Fossil",
+"pictures": 124,
+"prints": {
+"1st Edition Holo": 15,
+"1st Edition": 47,
+"Unlimited Holo": 15,
+"Unlimited": 47
+},
+"en": "Fossil",
+"total": 62,
+"tcgdex": "base3"
+},
+{
+"id": "base2",
+"year": "1999",
+"name": "Jungle",
+"folder": "1999 Jungle",
+"pictures": 128,
+"prints": {
+"1st Edition Holo": 16,
+"1st Edition": 48,
+"Unlimited Holo": 16,
+"Unlimited": 48
+},
+"total": 64,
+"tcgdex": "base2"
+},
+{
+"id": "wizards-black-star-promos",
+"year": "1999",
+"name": "Wizards Black Star Promos",
+"folder": "1999 Wizards Black Star Promos",
+"pictures": 2,
+"prints": {
+"Normal": 1,
+"Stamped": 1
+}
+}
+]

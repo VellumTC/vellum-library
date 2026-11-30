@@ -1,0 +1,98 @@
+[
+ {
+  "code": "zh-cn",
+  "name": "Chinese (Simplified)",
+  "sets": 0,
+  "pictures": 0
+ },
+ {
+  "code": "zh-tw",
+  "name": "Chinese (Traditional)",
+  "sets": 75,
+  "pictures": 6326
+ },
+ {
+  "code": "nl",
+  "name": "Dutch",
+  "sets": 4,
+  "pictures": 458
+ },
+ {
+  "code": "en",
+  "name": "English",
+  "sets": 211,
+  "pictures": 32032
+ },
+ {
+  "code": "fr",
+  "name": "French",
+  "sets": 128,
+  "pictures": 18369
+ },
+ {
+  "code": "de",
+  "name": "German",
+  "sets": 99,
+  "pictures": 15241
+ },
+ {
+  "code": "id",
+  "name": "Indonesian",
+  "sets": 20,
+  "pictures": 2621
+ },
+ {
+  "code": "it",
+  "name": "Italian",
+  "sets": 96,
+  "pictures": 14038
+ },
+ {
+  "code": "ja",
+  "name": "Japanese",
+  "sets": 36,
+  "pictures": 4270
+ },
+ {
+  "code": "ko",
+  "name": "Korean",
+  "sets": 144,
+  "pictures": 12237
+ },
+ {
+  "code": "pl",
+  "name": "Polish",
+  "sets": 0,
+  "pictures": 0
+ },
+ {
+  "code": "pt-br",
+  "name": "Portuguese (Brazilian)",
+  "sets": 81,
+  "pictures": 13438
+ },
+ {
+  "code": "ru",
+  "name": "Russian",
+  "sets": 0,
+  "pictures": 0
+ },
+ {
+  "code": "es",
+  "name": "Spanish (European)",
+  "sets": 94,
+  "pictures": 13937
+ },
+ {
+  "code": "es-mx",
+  "name": "Spanish (Latin American)",
+  "sets": 1,
+  "pictures": 52
+ },
+ {
+  "code": "th",
+  "name": "Thai",
+  "sets": 27,
+  "pictures": 2818
+ }
+]
